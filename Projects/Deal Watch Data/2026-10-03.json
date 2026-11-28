@@ -1,0 +1,5068 @@
+{
+  "updated": "2026-10-03",
+  "store": "Home Depot Canada — Edmonton Windermere (T6W 0L8)",
+  "event": "Home Depot's calendar is frozen on Oct 7: the online-only Must-See Deals week, the Pro Savings Event and the 59-item Weekly Depot Drop all still end that day, and no DEWALT or Husky tile renders in the Drop. Off Home Depot, KMS's monthly flyer runs Oct 1 - Nov 1 with three FlexVolt items at straight MAP, and UFA's runs to Oct 13",
+  "coverage": [
+    {
+      "name": "Home Depot Canada",
+      "state": "live",
+      "note": "Anchor — batteries, 60V tools, and the only source for Husky benches. Not one of the 40 Home Depot SKUs on the board moved on price for a twenty-first straight day, and fifteen of the sixteen Windermere shelf counts read back exactly where they were yesterday: DCB606 4, DCB609 3, DCB609C 14, DCB609-2 0, DCB606-2 5, DCB6112 3, DCS389B 5, DCG418B 6, DCS520B 1, DCS781B 4, DCST972X1 3, DCBL777B 7, DCPW1000B 5, DCHT870B 5, DCCS670X1 2 — the one exception a refill on the DCS578B circular saw, 8 to 9. The day's movement is all in the online pools and it runs mostly the right way: the DCB606 6.0Ah nearly doubled from 51 to 99, the matte-black 61-inch Husky bench refilled again from 80 to 86, the DCBL770B blower went 62 to 63 and the pole saw attachment 11 to 12, against the DCBL777Y1 blower kit thinning again from 3 to 1 and the DCB615 15Ah from 6 to 5. Nothing recovered: the DCB612 12Ah pack is fully out at Windermere and online with add-to-cart disabled for a sixth day, the matte-grey 72-inch heavy-duty bench is out online for a second day with add-to-cart disabled so the matte-white at $1,548 stays the only buyable 72-inch heavy-duty colour, and the DCCS670X1 chainsaw kit is still shelf stock only at 2 with every fulfilment option hidden. The sweeps found nothing to add: the two battery searches returned 114 and 120 results with 15 and 14 markdowns, every one of them either on a SKU already tracked or on a charger, adaptor, jobsite radio or 20V MAX pack — no 60V FlexVolt pack and no bare 60V brushless tool among the untracked markdowns — and the Husky searches returned 11 and 25 results whose only new mobile workbenches are a 41-inch, a 52-inch and a $3,398 professional-duty 72-inch, none of them a 61- or 72-inch inside target. Method note: the buy box rendered first time and the page header confirmed Edmonton Windermere, and every price, was-price, shelf count, online count and fulfilment option was then read from Home Depot's own store-localized product feed and search API with the store set to 7268, verified as EDMONTON WINDERMERE"
+    },
+    {
+      "name": "Alberta Drywall & Stucco Supply",
+      "state": "live",
+      "note": "Edmonton contractor supplier at 6030 50 St NW. Every tracked row held on both price and stock for a twelfth day — DCB606 $175 with 5, DCS388 $309.99 with 3, refurbished DCV585BR $395 with 5, refurbished DCD130B $279 with its last unit, DCBL770X1 bare tool $297 with 3, DCST970X1 bare tool $279 with 4, and the refurbished 21-inch snow blower kit at $1,099 with 3. The \"flexvolt 60v\" sweep held at 16 results and \"dewalt refurbished\" at 178, with no refurbished 60V bare tool beyond the two already on the board — the only other refurbished FlexVolt-labelled hit is still the DCD999, a 20V MAX tool with FlexVolt Advantage. The $315 DCD575-labelled \"Flex Volt 60V 7¼\" circular saw\" is still listed and still left off"
+    },
+    {
+      "name": "KMS Tools",
+      "state": "live",
+      "note": "Full FlexVolt dealer with an Edmonton store, read through the browser pane since Chrome still refuses the domain. All five rows unmoved on price for a fifth day — DCB612 $328, DCS578B $398, DCCS670B $348, DCBL772B $228 and the DCBL772X1 blower kit $418 on clearance, all five in stock online — and for the first time in days every Abbotsford shelf count held too: DCS578B 14, DCCS670B 2, DCBL772B 3, DCBL772X1 2, with the DCB612 still sold out there. The DCCS670B at $348 is still $71 under Home Depot's $419 for the identical bare tool, and the DCBL772B at $228 is still the cheapest 60V handheld blower anywhere on the board. The monthly flyer that opened Oct 1 and runs to Nov 1 still carries its three identified FlexVolt items at straight MAP — the DCS520T1 6½-inch tracksaw kit $799, the 8¼-inch table saw $859 and the 9-inch cut-off saw kit $1,349 — none of them discounted"
+    },
+    {
+      "name": "Grainger Canada",
+      "state": "live",
+      "note": "Supplying two packs, both unchanged on the dated markdown: DCB606 $205.99 from $350.94 and DCB612 $345.99 from $518.71, with the offer end date reading 30 Oct 2026 on both pages for a seventeenth day. Both pages rendered their price blocks first time today. Availability needs a postal code and both packs are flagged for special shipping"
+    },
+    {
+      "name": "Walmart.ca",
+      "state": "live",
+      "note": "Read cleanly and the DCB612 is confirmed at $328, sold and shipped by Preston Hardware and reading in stock. The free seller delivery quote has slipped another day, from Thu Oct 15 to Fri Oct 16, and it still answers against the browser's Calgary postal code rather than Edmonton, so treat the date as indicative. At $27.33/Ah it is still tied with KMS as the cheapest 12Ah pack on the board"
+    },
+    {
+      "name": "Canadian Tire",
+      "state": "none",
+      "note": "Re-swept Oct 3 and the answer has not changed. \"flexvolt 60v battery\" returned 56 results whose only DEWALT entries are 12V/20V MAX — the DCB104 multiport charger, the DCA1820 adaptor, a POWERSTACK 2-pack and the DCR025 jobsite radio — and \"dewalt 60v\" returned 27 with the DCR025 radio the lone FLEXVOLT-labelled hit among 28 DEWALT items. No 60V pack, no bare 60V tool and no Husky anywhere in the range"
+    },
+    {
+      "name": "Amazon.ca",
+      "state": "live",
+      "note": "Both rows held. The DCB609 9.0Ah pack stays at $305.66 for a second day with the buy box still Fastmedia (ship USA), so it remains the cheapest DCB609 anywhere, $33.34 under Home Depot's $339 — though at $33.96/Ah it is nowhere near the $28/Ah flag and the listing still reads \"usually ships within 6 to 7 days\" with free delivery Oct 23 – Nov 3. The DCS578B bare saw is untouched at $329 for an eighth day, still $40 under Home Depot and $69 under KMS, reading plain in stock from Impact Distribution with free delivery Oct 14 – 21"
+    },
+    {
+      "name": "Rona / Lowe's",
+      "state": "none",
+      "note": "Searched Oct 3 through the catalogue servlet: 100 results for \"dewalt flexvolt 60v\", with no 60V packs and no bare 60V tools among them. The lone FLEXVOLT hit is still the 12V/20V multiport fast charger"
+    }
+  ],
+  "groups": [
+    {
+      "id": "batteries",
+      "retailer": "Home Depot",
+      "name": "DeWalt 60V FlexVolt Batteries",
+      "rule": "Flag ≤ $28/Ah · strong buy ≤ $24/Ah",
+      "unit": "Ah",
+      "items": [
+        {
+          "name": "Single pack",
+          "model": "DCB606",
+          "sku": "1001014215",
+          "url": "https://www.homedepot.ca/product/dewalt-20v-60v-max-flexvolt-6-0ah-battery/1001014215",
+          "price": 198,
+          "was": 259,
+          "ah": 6,
+          "packs": 1,
+          "stock": "Holding at 4 on the shelf at Windermere — aisle 16, bay 002; pickup today, scheduled delivery, and the online pool nearly doubled from 51 to 99; 24% off",
+          "history": [
+            [
+              "2026-09-08",
+              198.0
+            ],
+            [
+              "2026-09-09",
+              198.0
+            ],
+            [
+              "2026-09-10",
+              198.0
+            ],
+            [
+              "2026-09-11",
+              198.0
+            ],
+            [
+              "2026-09-12",
+              198.0
+            ],
+            [
+              "2026-09-13",
+              198.0
+            ],
+            [
+              "2026-09-14",
+              198.0
+            ],
+            [
+              "2026-09-15",
+              198.0
+            ],
+            [
+              "2026-09-16",
+              198.0
+            ],
+            [
+              "2026-09-17",
+              198.0
+            ],
+            [
+              "2026-09-18",
+              198.0
+            ],
+            [
+              "2026-09-19",
+              198.0
+            ],
+            [
+              "2026-09-20",
+              198.0
+            ],
+            [
+              "2026-09-21",
+              198.0
+            ],
+            [
+              "2026-09-22",
+              198.0
+            ],
+            [
+              "2026-09-23",
+              198.0
+            ],
+            [
+              "2026-09-24",
+              198.0
+            ],
+            [
+              "2026-09-25",
+              198.0
+            ],
+            [
+              "2026-09-26",
+              198.0
+            ],
+            [
+              "2026-09-27",
+              198.0
+            ],
+            [
+              "2026-09-28",
+              198.0
+            ],
+            [
+              "2026-09-29",
+              198.0
+            ],
+            [
+              "2026-09-30",
+              198.0
+            ],
+            [
+              "2026-10-01",
+              198.0
+            ],
+            [
+              "2026-10-02",
+              198.0
+            ],
+            [
+              "2026-10-03",
+              198.0
+            ]
+          ]
+        },
+        {
+          "name": "Two-pack",
+          "model": "DCB606-2",
+          "sku": "1001013684",
+          "url": "https://www.homedepot.ca/product/dewalt-flexvolt-dcb606-2-20v-60v-max-flexvolt-lithium-ion-6-0-ah-battery-2-pack-/1001013684",
+          "price": 379,
+          "was": null,
+          "ah": 12,
+          "packs": 2,
+          "stock": "In stock at Windermere — 5 on hand, aisle SC, bay 161; free shipping, and the online pool holding at 99",
+          "history": [
+            [
+              "2026-09-08",
+              379.0
+            ],
+            [
+              "2026-09-09",
+              379.0
+            ],
+            [
+              "2026-09-10",
+              379.0
+            ],
+            [
+              "2026-09-11",
+              379.0
+            ],
+            [
+              "2026-09-12",
+              379.0
+            ],
+            [
+              "2026-09-13",
+              379.0
+            ],
+            [
+              "2026-09-14",
+              379.0
+            ],
+            [
+              "2026-09-15",
+              379.0
+            ],
+            [
+              "2026-09-16",
+              379.0
+            ],
+            [
+              "2026-09-17",
+              379.0
+            ],
+            [
+              "2026-09-18",
+              379.0
+            ],
+            [
+              "2026-09-19",
+              379.0
+            ],
+            [
+              "2026-09-20",
+              379.0
+            ],
+            [
+              "2026-09-21",
+              379.0
+            ],
+            [
+              "2026-09-22",
+              379.0
+            ],
+            [
+              "2026-09-23",
+              379.0
+            ],
+            [
+              "2026-09-24",
+              379.0
+            ],
+            [
+              "2026-09-25",
+              379.0
+            ],
+            [
+              "2026-09-26",
+              379.0
+            ],
+            [
+              "2026-09-27",
+              379.0
+            ],
+            [
+              "2026-09-28",
+              379.0
+            ],
+            [
+              "2026-09-29",
+              379.0
+            ],
+            [
+              "2026-09-30",
+              379.0
+            ],
+            [
+              "2026-10-01",
+              379.0
+            ],
+            [
+              "2026-10-02",
+              379.0
+            ],
+            [
+              "2026-10-03",
+              379.0
+            ]
+          ]
+        },
+        {
+          "name": "Single pack",
+          "model": "DCB609",
+          "sku": "1001032331",
+          "url": "https://www.homedepot.ca/product/dewalt-20v-60v-max-flexvolt-9-0-ah-battery/1001032331",
+          "price": 339,
+          "was": null,
+          "ah": 9,
+          "packs": 1,
+          "stock": "In stock at Windermere — aisle 16, bay 002; holding at 3 on the shelf, 100 online; free shipping",
+          "history": [
+            [
+              "2026-09-08",
+              339.0
+            ],
+            [
+              "2026-09-09",
+              339.0
+            ],
+            [
+              "2026-09-10",
+              339.0
+            ],
+            [
+              "2026-09-11",
+              339.0
+            ],
+            [
+              "2026-09-12",
+              339.0
+            ],
+            [
+              "2026-09-13",
+              339.0
+            ],
+            [
+              "2026-09-14",
+              339.0
+            ],
+            [
+              "2026-09-15",
+              339.0
+            ],
+            [
+              "2026-09-16",
+              339.0
+            ],
+            [
+              "2026-09-17",
+              339.0
+            ],
+            [
+              "2026-09-18",
+              339.0
+            ],
+            [
+              "2026-09-19",
+              339.0
+            ],
+            [
+              "2026-09-20",
+              339.0
+            ],
+            [
+              "2026-09-21",
+              339.0
+            ],
+            [
+              "2026-09-22",
+              339.0
+            ],
+            [
+              "2026-09-23",
+              339.0
+            ],
+            [
+              "2026-09-24",
+              339.0
+            ],
+            [
+              "2026-09-25",
+              339.0
+            ],
+            [
+              "2026-09-26",
+              339.0
+            ],
+            [
+              "2026-09-27",
+              339.0
+            ],
+            [
+              "2026-09-28",
+              339.0
+            ],
+            [
+              "2026-09-29",
+              339.0
+            ],
+            [
+              "2026-09-30",
+              339.0
+            ],
+            [
+              "2026-10-01",
+              339.0
+            ],
+            [
+              "2026-10-02",
+              339.0
+            ],
+            [
+              "2026-10-03",
+              339.0
+            ]
+          ]
+        },
+        {
+          "name": "Single pack",
+          "model": "DCB609",
+          "sku": "B01MQTIEMD",
+          "retailer": "Amazon.ca",
+          "url": "https://www.amazon.ca/dp/B01MQTIEMD",
+          "price": 305.66,
+          "was": null,
+          "ah": 9,
+          "packs": 1,
+          "stock": "Second day at $305.66 — buy box still Fastmedia (ship USA), usually ships within 6 to 7 days, FREE delivery Oct 23 – Nov 3; still the cheapest DCB609 anywhere",
+          "history": [
+            [
+              "2026-09-12",
+              334.0
+            ],
+            [
+              "2026-09-13",
+              334.0
+            ],
+            [
+              "2026-09-14",
+              334.0
+            ],
+            [
+              "2026-09-15",
+              334.0
+            ],
+            [
+              "2026-09-16",
+              334.0
+            ],
+            [
+              "2026-09-17",
+              334.0
+            ],
+            [
+              "2026-09-18",
+              334.0
+            ],
+            [
+              "2026-09-19",
+              334.0
+            ],
+            [
+              "2026-09-20",
+              334.0
+            ],
+            [
+              "2026-09-21",
+              334.0
+            ],
+            [
+              "2026-09-22",
+              328.5
+            ],
+            [
+              "2026-09-23",
+              334.0
+            ],
+            [
+              "2026-09-24",
+              334.0
+            ],
+            [
+              "2026-09-25",
+              334.0
+            ],
+            [
+              "2026-09-26",
+              334.0
+            ],
+            [
+              "2026-09-27",
+              334.0
+            ],
+            [
+              "2026-09-28",
+              334.0
+            ],
+            [
+              "2026-09-29",
+              334.0
+            ],
+            [
+              "2026-09-30",
+              334.0
+            ],
+            [
+              "2026-10-01",
+              334.0
+            ],
+            [
+              "2026-10-02",
+              305.66
+            ],
+            [
+              "2026-10-03",
+              305.66
+            ]
+          ]
+        },
+        {
+          "name": "Two-pack",
+          "model": "DCB609-2",
+          "sku": "1001032332",
+          "url": "https://www.homedepot.ca/product/dewalt-20v-60v-max-flexvolt-9-0ah-battery-2-pack-/1001032332",
+          "price": 428,
+          "was": 479,
+          "ah": 18,
+          "packs": 2,
+          "stock": "Still 0 on the shelf at Windermere — add-to-cart enabled with scheduled delivery and nearby-store pickup, 100 online; 11% off",
+          "history": [
+            [
+              "2026-09-08",
+              428.0
+            ],
+            [
+              "2026-09-09",
+              428.0
+            ],
+            [
+              "2026-09-10",
+              428.0
+            ],
+            [
+              "2026-09-11",
+              428.0
+            ],
+            [
+              "2026-09-12",
+              428.0
+            ],
+            [
+              "2026-09-13",
+              428.0
+            ],
+            [
+              "2026-09-14",
+              428.0
+            ],
+            [
+              "2026-09-15",
+              428.0
+            ],
+            [
+              "2026-09-16",
+              428.0
+            ],
+            [
+              "2026-09-17",
+              428.0
+            ],
+            [
+              "2026-09-18",
+              428.0
+            ],
+            [
+              "2026-09-19",
+              428.0
+            ],
+            [
+              "2026-09-20",
+              428.0
+            ],
+            [
+              "2026-09-21",
+              428.0
+            ],
+            [
+              "2026-09-22",
+              428.0
+            ],
+            [
+              "2026-09-23",
+              428.0
+            ],
+            [
+              "2026-09-24",
+              428.0
+            ],
+            [
+              "2026-09-25",
+              428.0
+            ],
+            [
+              "2026-09-26",
+              428.0
+            ],
+            [
+              "2026-09-27",
+              428.0
+            ],
+            [
+              "2026-09-28",
+              428.0
+            ],
+            [
+              "2026-09-29",
+              428.0
+            ],
+            [
+              "2026-09-30",
+              428.0
+            ],
+            [
+              "2026-10-01",
+              428.0
+            ],
+            [
+              "2026-10-02",
+              428.0
+            ],
+            [
+              "2026-10-03",
+              428.0
+            ]
+          ]
+        },
+        {
+          "name": "Single pack + fast charger",
+          "model": "DCB609C",
+          "sku": "1001936613",
+          "url": "https://www.homedepot.ca/product/dewalt-20v-60v-max-flexvolt-9-0-ah-battery-and-charger-kit/1001936613",
+          "price": 348,
+          "was": 398,
+          "ah": 9,
+          "packs": 1,
+          "bundle": "charger",
+          "stock": "In stock at Windermere — aisle 16, bay 002; holding at 14 on the shelf, 40 online; 13% off",
+          "history": [
+            [
+              "2026-09-09",
+              348.0
+            ],
+            [
+              "2026-09-10",
+              348.0
+            ],
+            [
+              "2026-09-11",
+              348.0
+            ],
+            [
+              "2026-09-12",
+              348.0
+            ],
+            [
+              "2026-09-13",
+              348.0
+            ],
+            [
+              "2026-09-14",
+              348.0
+            ],
+            [
+              "2026-09-15",
+              348.0
+            ],
+            [
+              "2026-09-16",
+              348.0
+            ],
+            [
+              "2026-09-17",
+              348.0
+            ],
+            [
+              "2026-09-18",
+              348.0
+            ],
+            [
+              "2026-09-19",
+              348.0
+            ],
+            [
+              "2026-09-20",
+              348.0
+            ],
+            [
+              "2026-09-21",
+              348.0
+            ],
+            [
+              "2026-09-22",
+              348.0
+            ],
+            [
+              "2026-09-23",
+              348.0
+            ],
+            [
+              "2026-09-24",
+              348.0
+            ],
+            [
+              "2026-09-25",
+              348.0
+            ],
+            [
+              "2026-09-26",
+              348.0
+            ],
+            [
+              "2026-09-27",
+              348.0
+            ],
+            [
+              "2026-09-28",
+              348.0
+            ],
+            [
+              "2026-09-29",
+              348.0
+            ],
+            [
+              "2026-09-30",
+              348.0
+            ],
+            [
+              "2026-10-01",
+              348.0
+            ],
+            [
+              "2026-10-02",
+              348.0
+            ],
+            [
+              "2026-10-03",
+              348.0
+            ]
+          ]
+        },
+        {
+          "name": "Single pack",
+          "model": "DCB612",
+          "sku": "1001308167",
+          "url": "https://www.homedepot.ca/product/dewalt-20v-60v-max-flexvolt-12-0ah-battery/1001308167",
+          "price": 419,
+          "was": null,
+          "ah": 12,
+          "packs": 1,
+          "stock": "Out of stock at Windermere and out of stock online, add-to-cart disabled — sixth day off the board",
+          "history": [
+            [
+              "2026-09-08",
+              419.0
+            ],
+            [
+              "2026-09-09",
+              419.0
+            ],
+            [
+              "2026-09-10",
+              419.0
+            ],
+            [
+              "2026-09-11",
+              419.0
+            ],
+            [
+              "2026-09-12",
+              419.0
+            ],
+            [
+              "2026-09-13",
+              419.0
+            ],
+            [
+              "2026-09-14",
+              419.0
+            ],
+            [
+              "2026-09-15",
+              419.0
+            ],
+            [
+              "2026-09-16",
+              419.0
+            ],
+            [
+              "2026-09-17",
+              419.0
+            ],
+            [
+              "2026-09-18",
+              419.0
+            ],
+            [
+              "2026-09-19",
+              419.0
+            ],
+            [
+              "2026-09-20",
+              419.0
+            ],
+            [
+              "2026-09-21",
+              419.0
+            ],
+            [
+              "2026-09-22",
+              419.0
+            ],
+            [
+              "2026-09-23",
+              419.0
+            ],
+            [
+              "2026-09-24",
+              419.0
+            ],
+            [
+              "2026-09-25",
+              419.0
+            ],
+            [
+              "2026-09-26",
+              419.0
+            ],
+            [
+              "2026-09-27",
+              419.0
+            ],
+            [
+              "2026-09-28",
+              419.0
+            ],
+            [
+              "2026-09-29",
+              419.0
+            ],
+            [
+              "2026-09-30",
+              419.0
+            ],
+            [
+              "2026-10-01",
+              419.0
+            ],
+            [
+              "2026-10-02",
+              419.0
+            ],
+            [
+              "2026-10-03",
+              419.0
+            ]
+          ],
+          "status": "gone"
+        },
+        {
+          "name": "Single pack — newer 12Ah SKU",
+          "model": "DCB6112",
+          "sku": "1001967060",
+          "url": "https://www.homedepot.ca/product/dewalt-flexvolt-20v-60v-max-12ah-battery/1001967060",
+          "price": 429,
+          "was": null,
+          "ah": 12,
+          "packs": 1,
+          "stock": "Holding at 3 on the shelf at Windermere, aisle 16, bay 002 — store stock only, nothing online",
+          "history": [
+            [
+              "2026-09-12",
+              429.0
+            ],
+            [
+              "2026-09-13",
+              429.0
+            ],
+            [
+              "2026-09-14",
+              429.0
+            ],
+            [
+              "2026-09-15",
+              429.0
+            ],
+            [
+              "2026-09-16",
+              429.0
+            ],
+            [
+              "2026-09-17",
+              429.0
+            ],
+            [
+              "2026-09-18",
+              429.0
+            ],
+            [
+              "2026-09-19",
+              429.0
+            ],
+            [
+              "2026-09-20",
+              429.0
+            ],
+            [
+              "2026-09-21",
+              429.0
+            ],
+            [
+              "2026-09-22",
+              429.0
+            ],
+            [
+              "2026-09-23",
+              429.0
+            ],
+            [
+              "2026-09-24",
+              429.0
+            ],
+            [
+              "2026-09-25",
+              429.0
+            ],
+            [
+              "2026-09-26",
+              429.0
+            ],
+            [
+              "2026-09-27",
+              429.0
+            ],
+            [
+              "2026-09-28",
+              429.0
+            ],
+            [
+              "2026-09-29",
+              429.0
+            ],
+            [
+              "2026-09-30",
+              429.0
+            ],
+            [
+              "2026-10-01",
+              429.0
+            ],
+            [
+              "2026-10-02",
+              429.0
+            ],
+            [
+              "2026-10-03",
+              429.0
+            ]
+          ]
+        },
+        {
+          "name": "Single pack — oil-resistant",
+          "model": "DCB609G",
+          "sku": "1001686735",
+          "url": "https://www.homedepot.ca/product/dewalt-20v-60v-max-flexvolt-9-0-ah-oil-resistant-battery/1001686735",
+          "price": 359,
+          "was": null,
+          "ah": 9,
+          "packs": 1,
+          "stock": "Not sold in-store — free ship to Windermere, holding at 12 online",
+          "history": [
+            [
+              "2026-09-14",
+              359.0
+            ],
+            [
+              "2026-09-15",
+              359.0
+            ],
+            [
+              "2026-09-16",
+              359.0
+            ],
+            [
+              "2026-09-17",
+              359.0
+            ],
+            [
+              "2026-09-18",
+              359.0
+            ],
+            [
+              "2026-09-19",
+              359.0
+            ],
+            [
+              "2026-09-20",
+              359.0
+            ],
+            [
+              "2026-09-21",
+              359.0
+            ],
+            [
+              "2026-09-22",
+              359.0
+            ],
+            [
+              "2026-09-23",
+              359.0
+            ],
+            [
+              "2026-09-24",
+              359.0
+            ],
+            [
+              "2026-09-25",
+              359.0
+            ],
+            [
+              "2026-09-26",
+              359.0
+            ],
+            [
+              "2026-09-27",
+              359.0
+            ],
+            [
+              "2026-09-28",
+              359.0
+            ],
+            [
+              "2026-09-29",
+              359.0
+            ],
+            [
+              "2026-09-30",
+              359.0
+            ],
+            [
+              "2026-10-01",
+              359.0
+            ],
+            [
+              "2026-10-02",
+              359.0
+            ],
+            [
+              "2026-10-03",
+              359.0
+            ]
+          ]
+        },
+        {
+          "name": "Single pack",
+          "model": "DCB612",
+          "sku": "DEW-DCB612",
+          "retailer": "KMS Tools",
+          "url": "https://www.kmstools.com/dewalt-flexvolt-20v-60v-max-12ah-battery-pack.html",
+          "price": 328,
+          "was": null,
+          "ah": 12,
+          "packs": 1,
+          "stock": "MAP $328 — in stock online; Abbotsford still sold out",
+          "history": [
+            [
+              "2026-09-09",
+              328.0
+            ],
+            [
+              "2026-09-10",
+              328.0
+            ],
+            [
+              "2026-09-11",
+              328.0
+            ],
+            [
+              "2026-09-12",
+              328.0
+            ],
+            [
+              "2026-09-13",
+              328.0
+            ],
+            [
+              "2026-09-14",
+              328.0
+            ],
+            [
+              "2026-09-15",
+              328.0
+            ],
+            [
+              "2026-09-16",
+              328.0
+            ],
+            [
+              "2026-09-17",
+              328.0
+            ],
+            [
+              "2026-09-18",
+              328.0
+            ],
+            [
+              "2026-09-19",
+              328.0
+            ],
+            [
+              "2026-09-20",
+              328.0
+            ],
+            [
+              "2026-09-21",
+              328.0
+            ],
+            [
+              "2026-09-22",
+              328.0
+            ],
+            [
+              "2026-09-23",
+              328.0
+            ],
+            [
+              "2026-09-24",
+              328.0
+            ],
+            [
+              "2026-09-25",
+              328.0
+            ],
+            [
+              "2026-09-26",
+              328.0
+            ],
+            [
+              "2026-09-27",
+              328.0
+            ],
+            [
+              "2026-09-28",
+              328.0
+            ],
+            [
+              "2026-09-29",
+              328.0
+            ],
+            [
+              "2026-09-30",
+              328.0
+            ],
+            [
+              "2026-10-01",
+              328.0
+            ],
+            [
+              "2026-10-02",
+              328.0
+            ],
+            [
+              "2026-10-03",
+              328.0
+            ]
+          ]
+        },
+        {
+          "name": "Single pack",
+          "model": "DCB612",
+          "sku": "4XXTU7WXODC9",
+          "retailer": "Walmart.ca",
+          "url": "https://www.walmart.ca/en/ip/DEWALT-FLEXVOLT-20V-60V-MAX-Battery-12-0-Ah-DCB612/4XXTU7WXODC9",
+          "price": 328,
+          "was": null,
+          "ah": 12,
+          "packs": 1,
+          "stock": "Sold and shipped by Preston Hardware, in stock; free seller delivery quote slipped a day to Fri Oct 16 (quote returned against the browser's Calgary postal code)",
+          "history": [
+            [
+              "2026-09-09",
+              328.0
+            ],
+            [
+              "2026-09-10",
+              328.0
+            ],
+            [
+              "2026-09-11",
+              328.0
+            ],
+            [
+              "2026-09-12",
+              328.0
+            ],
+            [
+              "2026-09-13",
+              328.0
+            ],
+            [
+              "2026-09-14",
+              328.0
+            ],
+            [
+              "2026-09-16",
+              328.0
+            ],
+            [
+              "2026-09-17",
+              328.0
+            ],
+            [
+              "2026-09-18",
+              328.0
+            ],
+            [
+              "2026-09-19",
+              328.0
+            ],
+            [
+              "2026-09-20",
+              328.0
+            ],
+            [
+              "2026-09-21",
+              328.0
+            ],
+            [
+              "2026-09-22",
+              328.0
+            ],
+            [
+              "2026-09-23",
+              328.0
+            ],
+            [
+              "2026-09-24",
+              328.0
+            ],
+            [
+              "2026-09-25",
+              328.0
+            ],
+            [
+              "2026-09-26",
+              328.0
+            ],
+            [
+              "2026-09-27",
+              328.0
+            ],
+            [
+              "2026-09-28",
+              328.0
+            ],
+            [
+              "2026-09-29",
+              328.0
+            ],
+            [
+              "2026-09-30",
+              328.0
+            ],
+            [
+              "2026-10-01",
+              328.0
+            ],
+            [
+              "2026-10-02",
+              328.0
+            ],
+            [
+              "2026-10-03",
+              328.0
+            ]
+          ]
+        },
+        {
+          "name": "Single pack",
+          "model": "DCB615",
+          "sku": "1001686738",
+          "url": "https://www.homedepot.ca/product/dewalt-20v-60v-max-flexvolt-15-0-ah-battery/1001686738",
+          "price": 559,
+          "was": null,
+          "ah": 15,
+          "packs": 1,
+          "stock": "Not sold in-store — free ship to Windermere, thinned from 6 to 5 online",
+          "history": [
+            [
+              "2026-09-08",
+              559.0
+            ],
+            [
+              "2026-09-09",
+              559.0
+            ],
+            [
+              "2026-09-10",
+              559.0
+            ],
+            [
+              "2026-09-11",
+              559.0
+            ],
+            [
+              "2026-09-12",
+              559.0
+            ],
+            [
+              "2026-09-13",
+              559.0
+            ],
+            [
+              "2026-09-14",
+              559.0
+            ],
+            [
+              "2026-09-15",
+              559.0
+            ],
+            [
+              "2026-09-16",
+              559.0
+            ],
+            [
+              "2026-09-17",
+              559.0
+            ],
+            [
+              "2026-09-18",
+              559.0
+            ],
+            [
+              "2026-09-19",
+              559.0
+            ],
+            [
+              "2026-09-20",
+              559.0
+            ],
+            [
+              "2026-09-21",
+              559.0
+            ],
+            [
+              "2026-09-22",
+              559.0
+            ],
+            [
+              "2026-09-23",
+              559.0
+            ],
+            [
+              "2026-09-24",
+              559.0
+            ],
+            [
+              "2026-09-25",
+              559.0
+            ],
+            [
+              "2026-09-26",
+              559.0
+            ],
+            [
+              "2026-09-27",
+              559.0
+            ],
+            [
+              "2026-09-28",
+              559.0
+            ],
+            [
+              "2026-09-29",
+              559.0
+            ],
+            [
+              "2026-09-30",
+              559.0
+            ],
+            [
+              "2026-10-01",
+              559.0
+            ],
+            [
+              "2026-10-02",
+              559.0
+            ],
+            [
+              "2026-10-03",
+              559.0
+            ]
+          ]
+        },
+        {
+          "name": "Single pack",
+          "model": "DCB606",
+          "sku": "ADSS-DCB606",
+          "retailer": "Alberta Drywall",
+          "url": "https://www.albertadrywall.com/products/dewalt-dcb606-flexvolt%C2%AE-20v60v-max-6ah-battery",
+          "price": 175,
+          "was": null,
+          "ah": 6,
+          "packs": 1,
+          "stock": "In stock — 5 at 6030 50 St NW, Edmonton; pickup usually ready in 24 hours, shipping available",
+          "history": [
+            [
+              "2026-09-17",
+              175.0
+            ],
+            [
+              "2026-09-18",
+              175.0
+            ],
+            [
+              "2026-09-19",
+              175.0
+            ],
+            [
+              "2026-09-20",
+              175.0
+            ],
+            [
+              "2026-09-21",
+              175.0
+            ],
+            [
+              "2026-09-22",
+              175.0
+            ],
+            [
+              "2026-09-23",
+              175.0
+            ],
+            [
+              "2026-09-24",
+              175.0
+            ],
+            [
+              "2026-09-25",
+              175.0
+            ],
+            [
+              "2026-09-26",
+              175.0
+            ],
+            [
+              "2026-09-27",
+              175.0
+            ],
+            [
+              "2026-09-28",
+              175.0
+            ],
+            [
+              "2026-09-29",
+              175.0
+            ],
+            [
+              "2026-09-30",
+              175.0
+            ],
+            [
+              "2026-10-01",
+              175.0
+            ],
+            [
+              "2026-10-02",
+              175.0
+            ],
+            [
+              "2026-10-03",
+              175.0
+            ]
+          ]
+        },
+        {
+          "name": "Single pack",
+          "model": "DCB606",
+          "sku": "BLDDCB606",
+          "retailer": "Grainger Canada",
+          "url": "https://www.grainger.ca/en/product/BATTERY-PACK-6-0-AH/p/BLDDCB606",
+          "price": 205.99,
+          "was": 350.94,
+          "ah": 6,
+          "packs": 1,
+          "stock": "Sale price, offer ends 30 Oct 2026 — availability needs a postal code; flagged as special shipping",
+          "history": [
+            [
+              "2026-09-17",
+              205.99
+            ],
+            [
+              "2026-09-18",
+              205.99
+            ],
+            [
+              "2026-09-19",
+              205.99
+            ],
+            [
+              "2026-09-20",
+              205.99
+            ],
+            [
+              "2026-09-21",
+              205.99
+            ],
+            [
+              "2026-09-22",
+              205.99
+            ],
+            [
+              "2026-09-23",
+              205.99
+            ],
+            [
+              "2026-09-24",
+              205.99
+            ],
+            [
+              "2026-09-25",
+              205.99
+            ],
+            [
+              "2026-09-26",
+              205.99
+            ],
+            [
+              "2026-09-27",
+              205.99
+            ],
+            [
+              "2026-09-28",
+              205.99
+            ],
+            [
+              "2026-09-29",
+              205.99
+            ],
+            [
+              "2026-09-30",
+              205.99
+            ],
+            [
+              "2026-10-01",
+              205.99
+            ],
+            [
+              "2026-10-02",
+              205.99
+            ],
+            [
+              "2026-10-03",
+              205.99
+            ]
+          ]
+        },
+        {
+          "name": "Single pack",
+          "model": "DCB612",
+          "sku": "BLDDCB612",
+          "retailer": "Grainger Canada",
+          "url": "https://www.grainger.ca/en/product/BATTERY-20V-60V-MAX-FLEXVOLT-12AH/p/BLDDCB612",
+          "price": 345.99,
+          "was": 518.71,
+          "ah": 12,
+          "packs": 1,
+          "stock": "Sale price, offer ends 30 Oct 2026 — availability needs a postal code; flagged as special shipping",
+          "history": [
+            [
+              "2026-09-17",
+              345.99
+            ],
+            [
+              "2026-09-18",
+              345.99
+            ],
+            [
+              "2026-09-19",
+              345.99
+            ],
+            [
+              "2026-09-20",
+              345.99
+            ],
+            [
+              "2026-09-21",
+              345.99
+            ],
+            [
+              "2026-09-22",
+              345.99
+            ],
+            [
+              "2026-09-23",
+              345.99
+            ],
+            [
+              "2026-09-24",
+              345.99
+            ],
+            [
+              "2026-09-25",
+              345.99
+            ],
+            [
+              "2026-09-26",
+              345.99
+            ],
+            [
+              "2026-09-27",
+              345.99
+            ],
+            [
+              "2026-09-28",
+              345.99
+            ],
+            [
+              "2026-09-29",
+              345.99
+            ],
+            [
+              "2026-09-30",
+              345.99
+            ],
+            [
+              "2026-10-01",
+              345.99
+            ],
+            [
+              "2026-10-02",
+              345.99
+            ],
+            [
+              "2026-10-03",
+              345.99
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sixtyv",
+      "retailer": "Home Depot",
+      "name": "60V Brushless — Bare Tools &amp; Attachments",
+      "rule": "Flag ≥ 15% off, or any bare-tool clearance",
+      "unit": null,
+      "items": [
+        {
+          "name": "FlexVolt 7¼\" circular saw with brake — bare tool",
+          "model": "DCS578B",
+          "sku": "B086MF32GR",
+          "retailer": "Amazon.ca",
+          "url": "https://www.amazon.ca/dp/B086MF32GR",
+          "price": 329,
+          "was": null,
+          "stock": "In stock from Impact Distribution at $329 — FREE delivery Oct 14 – 21, fastest Oct 9 – 14; eighth day at this price",
+          "history": [
+            [
+              "2026-09-10",
+              278.0
+            ],
+            [
+              "2026-09-11",
+              278.0
+            ],
+            [
+              "2026-09-12",
+              269.0
+            ],
+            [
+              "2026-09-13",
+              269.0
+            ],
+            [
+              "2026-09-14",
+              269.0
+            ],
+            [
+              "2026-09-15",
+              269.0
+            ],
+            [
+              "2026-09-16",
+              269.0
+            ],
+            [
+              "2026-09-17",
+              269.0
+            ],
+            [
+              "2026-09-18",
+              269.0
+            ],
+            [
+              "2026-09-19",
+              269.0
+            ],
+            [
+              "2026-09-20",
+              269.0
+            ],
+            [
+              "2026-09-21",
+              269.0
+            ],
+            [
+              "2026-09-22",
+              299.0
+            ],
+            [
+              "2026-09-23",
+              299.0
+            ],
+            [
+              "2026-09-24",
+              299.0
+            ],
+            [
+              "2026-09-25",
+              299.0
+            ],
+            [
+              "2026-09-26",
+              329.0
+            ],
+            [
+              "2026-09-27",
+              329.0
+            ],
+            [
+              "2026-09-28",
+              329.0
+            ],
+            [
+              "2026-09-29",
+              329.0
+            ],
+            [
+              "2026-09-30",
+              329.0
+            ],
+            [
+              "2026-10-01",
+              329.0
+            ],
+            [
+              "2026-10-02",
+              329.0
+            ],
+            [
+              "2026-10-03",
+              329.0
+            ]
+          ]
+        },
+        {
+          "name": "FlexVolt 7¼\" circular saw with brake — bare tool",
+          "model": "DCS578B",
+          "sku": "1001657253",
+          "url": "https://www.homedepot.ca/product/dewalt-flexvolt-60v-max-lithium-ion-brushless-7-1-4-inch-cordless-circular-saw-with-brake-tool-only-/1001657253",
+          "price": 369,
+          "was": null,
+          "stock": "In stock at Windermere — aisle 16, bay 004; up from 8 to 9 on the shelf, 3 online",
+          "history": [
+            [
+              "2026-09-13",
+              369.0
+            ],
+            [
+              "2026-09-14",
+              369.0
+            ],
+            [
+              "2026-09-15",
+              369.0
+            ],
+            [
+              "2026-09-16",
+              369.0
+            ],
+            [
+              "2026-09-17",
+              369.0
+            ],
+            [
+              "2026-09-18",
+              369.0
+            ],
+            [
+              "2026-09-19",
+              369.0
+            ],
+            [
+              "2026-09-20",
+              369.0
+            ],
+            [
+              "2026-09-21",
+              369.0
+            ],
+            [
+              "2026-09-22",
+              369.0
+            ],
+            [
+              "2026-09-23",
+              369.0
+            ],
+            [
+              "2026-09-24",
+              369.0
+            ],
+            [
+              "2026-09-25",
+              369.0
+            ],
+            [
+              "2026-09-26",
+              369.0
+            ],
+            [
+              "2026-09-27",
+              369.0
+            ],
+            [
+              "2026-09-28",
+              369.0
+            ],
+            [
+              "2026-09-29",
+              369.0
+            ],
+            [
+              "2026-09-30",
+              369.0
+            ],
+            [
+              "2026-10-01",
+              369.0
+            ],
+            [
+              "2026-10-02",
+              369.0
+            ],
+            [
+              "2026-10-03",
+              369.0
+            ]
+          ]
+        },
+        {
+          "name": "FlexVolt 7¼\" circular saw with brake — bare tool",
+          "model": "DCS578B",
+          "sku": "DEW-DCS578B",
+          "retailer": "KMS Tools",
+          "url": "https://www.kmstools.com/dewalt-flexvolt-60v-max-brushless-7-1-4-circular-saw-with-brake-tool-only.html",
+          "price": 398,
+          "was": null,
+          "stock": "MAP $398 — in stock online; Abbotsford holding at 14",
+          "history": [
+            [
+              "2026-09-09",
+              398.0
+            ],
+            [
+              "2026-09-10",
+              398.0
+            ],
+            [
+              "2026-09-11",
+              398.0
+            ],
+            [
+              "2026-09-12",
+              398.0
+            ],
+            [
+              "2026-09-13",
+              398.0
+            ],
+            [
+              "2026-09-14",
+              398.0
+            ],
+            [
+              "2026-09-15",
+              398.0
+            ],
+            [
+              "2026-09-16",
+              398.0
+            ],
+            [
+              "2026-09-17",
+              398.0
+            ],
+            [
+              "2026-09-18",
+              398.0
+            ],
+            [
+              "2026-09-19",
+              398.0
+            ],
+            [
+              "2026-09-20",
+              398.0
+            ],
+            [
+              "2026-09-21",
+              398.0
+            ],
+            [
+              "2026-09-22",
+              398.0
+            ],
+            [
+              "2026-09-23",
+              398.0
+            ],
+            [
+              "2026-09-24",
+              398.0
+            ],
+            [
+              "2026-09-25",
+              398.0
+            ],
+            [
+              "2026-09-26",
+              398.0
+            ],
+            [
+              "2026-09-27",
+              398.0
+            ],
+            [
+              "2026-09-28",
+              398.0
+            ],
+            [
+              "2026-09-29",
+              398.0
+            ],
+            [
+              "2026-09-30",
+              398.0
+            ],
+            [
+              "2026-10-01",
+              398.0
+            ],
+            [
+              "2026-10-02",
+              398.0
+            ],
+            [
+              "2026-10-03",
+              398.0
+            ]
+          ]
+        },
+        {
+          "name": "Reciprocating saw — bare tool",
+          "model": "DCS389B",
+          "sku": "1001657251",
+          "url": "https://www.homedepot.ca/product/dewalt-flexvolt-60v-max-lithium-ion-brushless-cordless-reciprocating-saw-tool-only-/1001657251",
+          "price": 369,
+          "was": null,
+          "stock": "In stock at Windermere — aisle 16, bay 004; holding at 5 on the shelf, 99 online; KMS lists the same bare tool at $398",
+          "history": [
+            [
+              "2026-09-13",
+              369.0
+            ],
+            [
+              "2026-09-14",
+              369.0
+            ],
+            [
+              "2026-09-15",
+              369.0
+            ],
+            [
+              "2026-09-16",
+              369.0
+            ],
+            [
+              "2026-09-17",
+              369.0
+            ],
+            [
+              "2026-09-18",
+              369.0
+            ],
+            [
+              "2026-09-19",
+              369.0
+            ],
+            [
+              "2026-09-20",
+              369.0
+            ],
+            [
+              "2026-09-21",
+              369.0
+            ],
+            [
+              "2026-09-22",
+              369.0
+            ],
+            [
+              "2026-09-23",
+              369.0
+            ],
+            [
+              "2026-09-24",
+              369.0
+            ],
+            [
+              "2026-09-25",
+              369.0
+            ],
+            [
+              "2026-09-26",
+              369.0
+            ],
+            [
+              "2026-09-27",
+              369.0
+            ],
+            [
+              "2026-09-28",
+              369.0
+            ],
+            [
+              "2026-09-29",
+              369.0
+            ],
+            [
+              "2026-09-30",
+              369.0
+            ],
+            [
+              "2026-10-01",
+              369.0
+            ],
+            [
+              "2026-10-02",
+              369.0
+            ],
+            [
+              "2026-10-03",
+              369.0
+            ]
+          ]
+        },
+        {
+          "name": "4½\"–6\" grinder with kickback brake — bare tool",
+          "model": "DCG418B",
+          "sku": "1001657249",
+          "url": "https://www.homedepot.ca/product/dewalt-flexvolt-60v-lithium-ion-brushless-4-1-2-6-cordless-grinder-with-kickback-brake-tool-only-/1001657249",
+          "price": 329,
+          "was": null,
+          "stock": "In stock at Windermere — aisle 16, bay 004; holding at 6 on the shelf, 19 online; KMS lists the same bare tool at $398",
+          "history": [
+            [
+              "2026-09-13",
+              329.0
+            ],
+            [
+              "2026-09-14",
+              329.0
+            ],
+            [
+              "2026-09-15",
+              329.0
+            ],
+            [
+              "2026-09-16",
+              329.0
+            ],
+            [
+              "2026-09-17",
+              329.0
+            ],
+            [
+              "2026-09-18",
+              329.0
+            ],
+            [
+              "2026-09-19",
+              329.0
+            ],
+            [
+              "2026-09-20",
+              329.0
+            ],
+            [
+              "2026-09-21",
+              329.0
+            ],
+            [
+              "2026-09-22",
+              329.0
+            ],
+            [
+              "2026-09-23",
+              329.0
+            ],
+            [
+              "2026-09-24",
+              329.0
+            ],
+            [
+              "2026-09-25",
+              329.0
+            ],
+            [
+              "2026-09-26",
+              329.0
+            ],
+            [
+              "2026-09-27",
+              329.0
+            ],
+            [
+              "2026-09-28",
+              329.0
+            ],
+            [
+              "2026-09-29",
+              329.0
+            ],
+            [
+              "2026-09-30",
+              329.0
+            ],
+            [
+              "2026-10-01",
+              329.0
+            ],
+            [
+              "2026-10-02",
+              329.0
+            ],
+            [
+              "2026-10-03",
+              329.0
+            ]
+          ]
+        },
+        {
+          "name": "6½\" tracksaw — bare tool",
+          "model": "DCS520B",
+          "sku": "1001065792",
+          "url": "https://www.homedepot.ca/product/dewalt-60v-max-flexvolt-lithium-ion-cordless-brushless-6-1-2-inch-tracksaw-tool-only-/1001065792",
+          "price": 589,
+          "was": null,
+          "stock": "In stock at Windermere — aisle 16, bay 006; still 1 on the shelf, 4 online; KMS ties at $589",
+          "history": [
+            [
+              "2026-09-15",
+              589.0
+            ],
+            [
+              "2026-09-16",
+              589.0
+            ],
+            [
+              "2026-09-17",
+              589.0
+            ],
+            [
+              "2026-09-18",
+              589.0
+            ],
+            [
+              "2026-09-19",
+              589.0
+            ],
+            [
+              "2026-09-20",
+              589.0
+            ],
+            [
+              "2026-09-21",
+              589.0
+            ],
+            [
+              "2026-09-22",
+              589.0
+            ],
+            [
+              "2026-09-23",
+              589.0
+            ],
+            [
+              "2026-09-24",
+              589.0
+            ],
+            [
+              "2026-09-25",
+              589.0
+            ],
+            [
+              "2026-09-26",
+              589.0
+            ],
+            [
+              "2026-09-27",
+              589.0
+            ],
+            [
+              "2026-09-28",
+              589.0
+            ],
+            [
+              "2026-09-29",
+              589.0
+            ],
+            [
+              "2026-09-30",
+              589.0
+            ],
+            [
+              "2026-10-01",
+              589.0
+            ],
+            [
+              "2026-10-02",
+              589.0
+            ],
+            [
+              "2026-10-03",
+              589.0
+            ]
+          ]
+        },
+        {
+          "name": "780 CFM premium axial blower — bare tool",
+          "model": "DCBL777B",
+          "sku": "1001824471",
+          "url": "https://www.homedepot.ca/product/dewalt-60v-max-flexvolt-780-cfm-premium-axial-blower-tool-only-/1001824471",
+          "price": 349,
+          "was": null,
+          "stock": "In stock at Windermere — aisle 1, bay 014; holding at 7 on the shelf, 30 online",
+          "history": [
+            [
+              "2026-09-14",
+              349.0
+            ],
+            [
+              "2026-09-15",
+              349.0
+            ],
+            [
+              "2026-09-16",
+              349.0
+            ],
+            [
+              "2026-09-17",
+              349.0
+            ],
+            [
+              "2026-09-18",
+              349.0
+            ],
+            [
+              "2026-09-19",
+              349.0
+            ],
+            [
+              "2026-09-20",
+              349.0
+            ],
+            [
+              "2026-09-21",
+              349.0
+            ],
+            [
+              "2026-09-22",
+              349.0
+            ],
+            [
+              "2026-09-23",
+              349.0
+            ],
+            [
+              "2026-09-24",
+              349.0
+            ],
+            [
+              "2026-09-25",
+              349.0
+            ],
+            [
+              "2026-09-26",
+              349.0
+            ],
+            [
+              "2026-09-27",
+              349.0
+            ],
+            [
+              "2026-09-28",
+              349.0
+            ],
+            [
+              "2026-09-29",
+              349.0
+            ],
+            [
+              "2026-09-30",
+              349.0
+            ],
+            [
+              "2026-10-01",
+              349.0
+            ],
+            [
+              "2026-10-02",
+              349.0
+            ],
+            [
+              "2026-10-03",
+              349.0
+            ]
+          ]
+        },
+        {
+          "name": "17\" attachment-capable string trimmer — bare tool",
+          "model": "DCST972B",
+          "sku": "1001651196",
+          "url": "https://www.homedepot.ca/product/dewalt-flexvolt-60v-max-lithium-ion-brushless-cordless-17-in-attachment-capable-string-trimmer-tool-only-/1001651196",
+          "price": 299,
+          "was": null,
+          "stock": "Not sold in-store — free ship to Windermere, holding at 36 online; KMS lists the same bare tool at $329",
+          "history": [
+            [
+              "2026-09-10",
+              299.0
+            ],
+            [
+              "2026-09-11",
+              299.0
+            ],
+            [
+              "2026-09-12",
+              299.0
+            ],
+            [
+              "2026-09-13",
+              299.0
+            ],
+            [
+              "2026-09-14",
+              299.0
+            ],
+            [
+              "2026-09-15",
+              299.0
+            ],
+            [
+              "2026-09-16",
+              299.0
+            ],
+            [
+              "2026-09-17",
+              299.0
+            ],
+            [
+              "2026-09-18",
+              299.0
+            ],
+            [
+              "2026-09-19",
+              299.0
+            ],
+            [
+              "2026-09-20",
+              299.0
+            ],
+            [
+              "2026-09-21",
+              299.0
+            ],
+            [
+              "2026-09-22",
+              299.0
+            ],
+            [
+              "2026-09-23",
+              299.0
+            ],
+            [
+              "2026-09-24",
+              299.0
+            ],
+            [
+              "2026-09-25",
+              299.0
+            ],
+            [
+              "2026-09-26",
+              299.0
+            ],
+            [
+              "2026-09-27",
+              299.0
+            ],
+            [
+              "2026-09-28",
+              299.0
+            ],
+            [
+              "2026-09-29",
+              299.0
+            ],
+            [
+              "2026-09-30",
+              299.0
+            ],
+            [
+              "2026-10-01",
+              299.0
+            ],
+            [
+              "2026-10-02",
+              299.0
+            ],
+            [
+              "2026-10-03",
+              299.0
+            ]
+          ]
+        },
+        {
+          "name": "7½\" attachment-capable edger — bare tool",
+          "model": "DCED472B",
+          "sku": "1001651194",
+          "url": "https://www.homedepot.ca/product/dewalt-flexvolt-60v-max-lithium-ion-cordless-brushless-7-1-2-in-attachment-capable-edger-tool-only-/1001651194",
+          "price": 299,
+          "was": null,
+          "stock": "Not sold in-store — free ship to Windermere, holding at 12 online",
+          "history": [
+            [
+              "2026-09-15",
+              299.0
+            ],
+            [
+              "2026-09-16",
+              299.0
+            ],
+            [
+              "2026-09-17",
+              299.0
+            ],
+            [
+              "2026-09-18",
+              299.0
+            ],
+            [
+              "2026-09-19",
+              299.0
+            ],
+            [
+              "2026-09-20",
+              299.0
+            ],
+            [
+              "2026-09-21",
+              299.0
+            ],
+            [
+              "2026-09-22",
+              299.0
+            ],
+            [
+              "2026-09-23",
+              299.0
+            ],
+            [
+              "2026-09-24",
+              299.0
+            ],
+            [
+              "2026-09-25",
+              299.0
+            ],
+            [
+              "2026-09-26",
+              299.0
+            ],
+            [
+              "2026-09-27",
+              299.0
+            ],
+            [
+              "2026-09-28",
+              299.0
+            ],
+            [
+              "2026-09-29",
+              299.0
+            ],
+            [
+              "2026-09-30",
+              299.0
+            ],
+            [
+              "2026-10-01",
+              299.0
+            ],
+            [
+              "2026-10-02",
+              299.0
+            ],
+            [
+              "2026-10-03",
+              299.0
+            ]
+          ]
+        },
+        {
+          "name": "12\" sliding compound miter saw — bare tool",
+          "model": "DCS781B",
+          "sku": "1001769821",
+          "url": "https://www.homedepot.ca/product/dewalt-flexvolt-60v-max-12-inch-sliding-miter-saw-tool-only-/1001769821",
+          "price": 969,
+          "was": null,
+          "stock": "In stock at Windermere — aisle 16, bay 007; holding at 4 on the shelf, 15 online; KMS ties at $969",
+          "history": [
+            [
+              "2026-09-12",
+              969.0
+            ],
+            [
+              "2026-09-13",
+              969.0
+            ],
+            [
+              "2026-09-14",
+              969.0
+            ],
+            [
+              "2026-09-15",
+              969.0
+            ],
+            [
+              "2026-09-16",
+              969.0
+            ],
+            [
+              "2026-09-17",
+              969.0
+            ],
+            [
+              "2026-09-18",
+              969.0
+            ],
+            [
+              "2026-09-19",
+              969.0
+            ],
+            [
+              "2026-09-20",
+              969.0
+            ],
+            [
+              "2026-09-21",
+              969.0
+            ],
+            [
+              "2026-09-22",
+              969.0
+            ],
+            [
+              "2026-09-23",
+              969.0
+            ],
+            [
+              "2026-09-24",
+              969.0
+            ],
+            [
+              "2026-09-25",
+              969.0
+            ],
+            [
+              "2026-09-26",
+              969.0
+            ],
+            [
+              "2026-09-27",
+              969.0
+            ],
+            [
+              "2026-09-28",
+              969.0
+            ],
+            [
+              "2026-09-29",
+              969.0
+            ],
+            [
+              "2026-09-30",
+              969.0
+            ],
+            [
+              "2026-10-01",
+              969.0
+            ],
+            [
+              "2026-10-02",
+              969.0
+            ],
+            [
+              "2026-10-03",
+              969.0
+            ]
+          ]
+        },
+        {
+          "name": "12\" sliding compound miter saw kit (9Ah + charger)",
+          "model": "DCS781X1",
+          "sku": "1001805204",
+          "url": "https://www.homedepot.ca/product/dewalt-60v-max-flexvolt-12-inch-sliding-miter-saw-kit-with-9-ah-battery-charger/1001805204",
+          "price": 999,
+          "was": 1249,
+          "stock": "Not sold in-store — free shipping, 99 online; 20% off, and $1 under KMS's $998",
+          "history": [
+            [
+              "2026-09-11",
+              999.0
+            ],
+            [
+              "2026-09-12",
+              999.0
+            ],
+            [
+              "2026-09-13",
+              999.0
+            ],
+            [
+              "2026-09-14",
+              999.0
+            ],
+            [
+              "2026-09-15",
+              999.0
+            ],
+            [
+              "2026-09-16",
+              999.0
+            ],
+            [
+              "2026-09-17",
+              999.0
+            ],
+            [
+              "2026-09-18",
+              999.0
+            ],
+            [
+              "2026-09-19",
+              999.0
+            ],
+            [
+              "2026-09-20",
+              999.0
+            ],
+            [
+              "2026-09-21",
+              999.0
+            ],
+            [
+              "2026-09-22",
+              999.0
+            ],
+            [
+              "2026-09-23",
+              999.0
+            ],
+            [
+              "2026-09-24",
+              999.0
+            ],
+            [
+              "2026-09-25",
+              999.0
+            ],
+            [
+              "2026-09-26",
+              999.0
+            ],
+            [
+              "2026-09-27",
+              999.0
+            ],
+            [
+              "2026-09-28",
+              999.0
+            ],
+            [
+              "2026-09-29",
+              999.0
+            ],
+            [
+              "2026-09-30",
+              999.0
+            ],
+            [
+              "2026-10-01",
+              999.0
+            ],
+            [
+              "2026-10-02",
+              999.0
+            ],
+            [
+              "2026-10-03",
+              999.0
+            ]
+          ]
+        },
+        {
+          "name": "17\" attachment-capable string trimmer kit (9Ah + charger)",
+          "model": "DCST972X1",
+          "sku": "1001587655",
+          "url": "https://www.homedepot.ca/product/dewalt-60v-max-flexvolt-lithium-ion-cordless-brushless-17-inch-folding-attachment-capable-string-trimmer-kit-with-9ah-battery-and-charger/1001587655",
+          "price": 428,
+          "was": 489,
+          "stock": "In stock at Windermere — aisle 1, bay 014; holding at 3 on the shelf, store pickup still not offered; free shipping, 12% off",
+          "history": [
+            [
+              "2026-09-08",
+              428.0
+            ],
+            [
+              "2026-09-09",
+              428.0
+            ],
+            [
+              "2026-09-10",
+              428.0
+            ],
+            [
+              "2026-09-11",
+              428.0
+            ],
+            [
+              "2026-09-12",
+              428.0
+            ],
+            [
+              "2026-09-13",
+              428.0
+            ],
+            [
+              "2026-09-14",
+              428.0
+            ],
+            [
+              "2026-09-15",
+              428.0
+            ],
+            [
+              "2026-09-16",
+              428.0
+            ],
+            [
+              "2026-09-17",
+              428.0
+            ],
+            [
+              "2026-09-18",
+              428.0
+            ],
+            [
+              "2026-09-19",
+              428.0
+            ],
+            [
+              "2026-09-20",
+              428.0
+            ],
+            [
+              "2026-09-21",
+              428.0
+            ],
+            [
+              "2026-09-22",
+              428.0
+            ],
+            [
+              "2026-09-23",
+              428.0
+            ],
+            [
+              "2026-09-24",
+              428.0
+            ],
+            [
+              "2026-09-25",
+              428.0
+            ],
+            [
+              "2026-09-26",
+              428.0
+            ],
+            [
+              "2026-09-27",
+              428.0
+            ],
+            [
+              "2026-09-28",
+              428.0
+            ],
+            [
+              "2026-09-29",
+              428.0
+            ],
+            [
+              "2026-09-30",
+              428.0
+            ],
+            [
+              "2026-10-01",
+              428.0
+            ],
+            [
+              "2026-10-02",
+              428.0
+            ],
+            [
+              "2026-10-03",
+              428.0
+            ]
+          ]
+        },
+        {
+          "name": "Pole saw attachment",
+          "model": "DWOAS8PS",
+          "sku": "1001592778",
+          "url": "https://www.homedepot.ca/product/dewalt-flexvolt-pole-saw-string-trimmer-attachment/1001592778",
+          "price": 179,
+          "was": null,
+          "stock": "Not sold in-store — free ship to Windermere, up from 11 to 12 online; the page carries model DWOAS6PS, not DWOAS8PS",
+          "history": [
+            [
+              "2026-09-08",
+              179.0
+            ],
+            [
+              "2026-09-09",
+              179.0
+            ],
+            [
+              "2026-09-10",
+              179.0
+            ],
+            [
+              "2026-09-11",
+              179.0
+            ],
+            [
+              "2026-09-12",
+              179.0
+            ],
+            [
+              "2026-09-13",
+              179.0
+            ],
+            [
+              "2026-09-14",
+              179.0
+            ],
+            [
+              "2026-09-15",
+              179.0
+            ],
+            [
+              "2026-09-16",
+              179.0
+            ],
+            [
+              "2026-09-17",
+              179.0
+            ],
+            [
+              "2026-09-18",
+              179.0
+            ],
+            [
+              "2026-09-19",
+              179.0
+            ],
+            [
+              "2026-09-20",
+              179.0
+            ],
+            [
+              "2026-09-21",
+              179.0
+            ],
+            [
+              "2026-09-22",
+              179.0
+            ],
+            [
+              "2026-09-23",
+              179.0
+            ],
+            [
+              "2026-09-24",
+              179.0
+            ],
+            [
+              "2026-09-25",
+              179.0
+            ],
+            [
+              "2026-09-26",
+              179.0
+            ],
+            [
+              "2026-09-27",
+              179.0
+            ],
+            [
+              "2026-09-28",
+              179.0
+            ],
+            [
+              "2026-09-29",
+              179.0
+            ],
+            [
+              "2026-09-30",
+              179.0
+            ],
+            [
+              "2026-10-01",
+              179.0
+            ],
+            [
+              "2026-10-02",
+              179.0
+            ],
+            [
+              "2026-10-03",
+              179.0
+            ]
+          ]
+        },
+        {
+          "name": "7½\" attachment-capable edger kit",
+          "model": "DCED472",
+          "sku": "1001651193",
+          "url": "https://www.homedepot.ca/product/dewalt-flexvolt-60v-max-lithium-ion-cordless-brushless-7-1-2-in-attachment-capable-edger-kit/1001651193",
+          "price": 449,
+          "was": null,
+          "stock": "Not sold in-store — free ship to Windermere, still down to 1 online; the page carries model DCED472X1",
+          "history": [
+            [
+              "2026-09-09",
+              449.0
+            ],
+            [
+              "2026-09-10",
+              449.0
+            ],
+            [
+              "2026-09-11",
+              449.0
+            ],
+            [
+              "2026-09-12",
+              449.0
+            ],
+            [
+              "2026-09-13",
+              449.0
+            ],
+            [
+              "2026-09-14",
+              449.0
+            ],
+            [
+              "2026-09-15",
+              449.0
+            ],
+            [
+              "2026-09-16",
+              449.0
+            ],
+            [
+              "2026-09-17",
+              449.0
+            ],
+            [
+              "2026-09-18",
+              449.0
+            ],
+            [
+              "2026-09-19",
+              449.0
+            ],
+            [
+              "2026-09-20",
+              449.0
+            ],
+            [
+              "2026-09-21",
+              449.0
+            ],
+            [
+              "2026-09-22",
+              449.0
+            ],
+            [
+              "2026-09-23",
+              449.0
+            ],
+            [
+              "2026-09-24",
+              449.0
+            ],
+            [
+              "2026-09-25",
+              449.0
+            ],
+            [
+              "2026-09-26",
+              449.0
+            ],
+            [
+              "2026-09-27",
+              449.0
+            ],
+            [
+              "2026-09-28",
+              449.0
+            ],
+            [
+              "2026-09-29",
+              449.0
+            ],
+            [
+              "2026-09-30",
+              449.0
+            ],
+            [
+              "2026-10-01",
+              449.0
+            ],
+            [
+              "2026-10-02",
+              449.0
+            ],
+            [
+              "2026-10-03",
+              449.0
+            ]
+          ]
+        },
+        {
+          "name": "FlexVolt handheld axial blower kit (battery + charger)",
+          "model": "DCBL772X1",
+          "sku": "DEW-DCBL772X1",
+          "retailer": "KMS Tools",
+          "url": "https://www.kmstools.com/dewalt-60v-max-flexvolt-brushless-handheld-axial-blower-kit-with-battery-and-charger.html",
+          "price": 418,
+          "was": null,
+          "stock": "Clearance — in stock online, holding at 2 at Abbotsford; Home Depot lists the same kit at $419",
+          "history": [
+            [
+              "2026-09-09",
+              418.0
+            ],
+            [
+              "2026-09-10",
+              418.0
+            ],
+            [
+              "2026-09-11",
+              418.0
+            ],
+            [
+              "2026-09-12",
+              418.0
+            ],
+            [
+              "2026-09-13",
+              418.0
+            ],
+            [
+              "2026-09-14",
+              418.0
+            ],
+            [
+              "2026-09-15",
+              418.0
+            ],
+            [
+              "2026-09-16",
+              418.0
+            ],
+            [
+              "2026-09-17",
+              418.0
+            ],
+            [
+              "2026-09-18",
+              418.0
+            ],
+            [
+              "2026-09-19",
+              418.0
+            ],
+            [
+              "2026-09-20",
+              418.0
+            ],
+            [
+              "2026-09-21",
+              418.0
+            ],
+            [
+              "2026-09-22",
+              418.0
+            ],
+            [
+              "2026-09-23",
+              418.0
+            ],
+            [
+              "2026-09-24",
+              418.0
+            ],
+            [
+              "2026-09-25",
+              418.0
+            ],
+            [
+              "2026-09-26",
+              418.0
+            ],
+            [
+              "2026-09-27",
+              418.0
+            ],
+            [
+              "2026-09-28",
+              418.0
+            ],
+            [
+              "2026-09-29",
+              418.0
+            ],
+            [
+              "2026-09-30",
+              418.0
+            ],
+            [
+              "2026-10-01",
+              418.0
+            ],
+            [
+              "2026-10-02",
+              418.0
+            ],
+            [
+              "2026-10-03",
+              418.0
+            ]
+          ]
+        },
+        {
+          "name": "760 CFM premium axial blower kit (12Ah + charger)",
+          "model": "DCBL777Y1",
+          "sku": "1001857144",
+          "url": "https://www.homedepot.ca/product/dewalt-60v-max-flexvolt-760-cfm-premium-axial-blower-kit-with-1-12-0ah-flexvolt-battery-and-charger/1001857144",
+          "price": 499,
+          "was": null,
+          "stock": "Not sold in-store — free ship to Windermere, thinned again from 3 to 1 online; KMS lists the same kit at $498",
+          "history": [
+            [
+              "2026-09-17",
+              499.0
+            ],
+            [
+              "2026-09-18",
+              499.0
+            ],
+            [
+              "2026-09-19",
+              499.0
+            ],
+            [
+              "2026-09-20",
+              499.0
+            ],
+            [
+              "2026-09-21",
+              499.0
+            ],
+            [
+              "2026-09-22",
+              499.0
+            ],
+            [
+              "2026-09-23",
+              499.0
+            ],
+            [
+              "2026-09-24",
+              499.0
+            ],
+            [
+              "2026-09-25",
+              499.0
+            ],
+            [
+              "2026-09-26",
+              499.0
+            ],
+            [
+              "2026-09-27",
+              499.0
+            ],
+            [
+              "2026-09-28",
+              499.0
+            ],
+            [
+              "2026-09-29",
+              499.0
+            ],
+            [
+              "2026-09-30",
+              499.0
+            ],
+            [
+              "2026-10-01",
+              499.0
+            ],
+            [
+              "2026-10-02",
+              499.0
+            ],
+            [
+              "2026-10-03",
+              499.0
+            ]
+          ]
+        },
+        {
+          "name": "16\" chainsaw kit (9Ah + charger)",
+          "model": "DCCS670X1",
+          "sku": "1001047312",
+          "url": "https://www.homedepot.ca/product/dewalt-60v-max-flexvolt-lithium-ion-cordless-brushless-16-inch-chainsaw-kit-with-9ah-battery-and-charger/1001047312",
+          "price": 498,
+          "was": 579,
+          "stock": "Still 2 on the shelf at Windermere — add-to-cart, store pickup and every delivery option hidden, so it is shelf stock only; 14% off",
+          "history": [
+            [
+              "2026-09-17",
+              498.0
+            ],
+            [
+              "2026-09-18",
+              498.0
+            ],
+            [
+              "2026-09-19",
+              498.0
+            ],
+            [
+              "2026-09-20",
+              498.0
+            ],
+            [
+              "2026-09-21",
+              498.0
+            ],
+            [
+              "2026-09-22",
+              498.0
+            ],
+            [
+              "2026-09-23",
+              498.0
+            ],
+            [
+              "2026-09-24",
+              498.0
+            ],
+            [
+              "2026-09-25",
+              498.0
+            ],
+            [
+              "2026-09-26",
+              498.0
+            ],
+            [
+              "2026-09-27",
+              498.0
+            ],
+            [
+              "2026-09-28",
+              498.0
+            ],
+            [
+              "2026-09-29",
+              498.0
+            ],
+            [
+              "2026-09-30",
+              498.0
+            ],
+            [
+              "2026-10-01",
+              498.0
+            ],
+            [
+              "2026-10-02",
+              498.0
+            ],
+            [
+              "2026-10-03",
+              498.0
+            ]
+          ]
+        },
+        {
+          "name": "FlexVolt 60V reciprocating saw — bare tool",
+          "model": "DCS388",
+          "sku": "ADSS-DCS388",
+          "retailer": "Alberta Drywall",
+          "url": "https://www.albertadrywall.com/products/dewalt-flexvolt-60v-max-cordless-reciprocating-saw-1",
+          "price": 309.99,
+          "was": null,
+          "stock": "In stock — 3 at 6030 50 St NW, Edmonton; pickup usually ready in 24 hours",
+          "history": [
+            [
+              "2026-09-18",
+              309.99
+            ],
+            [
+              "2026-09-19",
+              309.99
+            ],
+            [
+              "2026-09-20",
+              309.99
+            ],
+            [
+              "2026-09-21",
+              309.99
+            ],
+            [
+              "2026-09-22",
+              309.99
+            ],
+            [
+              "2026-09-23",
+              309.99
+            ],
+            [
+              "2026-09-24",
+              309.99
+            ],
+            [
+              "2026-09-25",
+              309.99
+            ],
+            [
+              "2026-09-26",
+              309.99
+            ],
+            [
+              "2026-09-27",
+              309.99
+            ],
+            [
+              "2026-09-28",
+              309.99
+            ],
+            [
+              "2026-09-29",
+              309.99
+            ],
+            [
+              "2026-09-30",
+              309.99
+            ],
+            [
+              "2026-10-01",
+              309.99
+            ],
+            [
+              "2026-10-02",
+              309.99
+            ],
+            [
+              "2026-10-03",
+              309.99
+            ]
+          ]
+        },
+        {
+          "name": "FlexVolt 60V dust extractor — refurbished bare tool",
+          "model": "DCV585BR",
+          "sku": "ADSS-DCV585BR",
+          "retailer": "Alberta Drywall",
+          "url": "https://www.albertadrywall.com/products/dewalt-flexvolt-60-max-cordless-dust-extractor-tool-only-refurbished",
+          "price": 395,
+          "was": null,
+          "stock": "Refurbished by DeWalt — 5 in stock at 6030 50 St NW, Edmonton; the refurbished DCV585T2R kit is $735 at the same store",
+          "history": [
+            [
+              "2026-09-18",
+              395.0
+            ],
+            [
+              "2026-09-19",
+              395.0
+            ],
+            [
+              "2026-09-20",
+              395.0
+            ],
+            [
+              "2026-09-21",
+              395.0
+            ],
+            [
+              "2026-09-22",
+              395.0
+            ],
+            [
+              "2026-09-23",
+              395.0
+            ],
+            [
+              "2026-09-24",
+              395.0
+            ],
+            [
+              "2026-09-25",
+              395.0
+            ],
+            [
+              "2026-09-26",
+              395.0
+            ],
+            [
+              "2026-09-27",
+              395.0
+            ],
+            [
+              "2026-09-28",
+              395.0
+            ],
+            [
+              "2026-09-29",
+              395.0
+            ],
+            [
+              "2026-09-30",
+              395.0
+            ],
+            [
+              "2026-10-01",
+              395.0
+            ],
+            [
+              "2026-10-02",
+              395.0
+            ],
+            [
+              "2026-10-03",
+              395.0
+            ]
+          ]
+        },
+        {
+          "name": "FlexVolt 60V mixer/drill with E-Clutch — refurbished bare tool",
+          "model": "DCD130B",
+          "sku": "ADSS-DCD130B",
+          "retailer": "Alberta Drywall",
+          "url": "https://www.albertadrywall.com/products/dewalt-dcd130-60v-max-cordless-mixer-drill-reburbished",
+          "price": 279,
+          "was": null,
+          "stock": "Refurbished by DeWalt — still only 1 in stock at 6030 50 St NW, Edmonton; the new DCD130 is $363.60 there and $359 at KMS",
+          "history": [
+            [
+              "2026-09-19",
+              279.0
+            ],
+            [
+              "2026-09-20",
+              279.0
+            ],
+            [
+              "2026-09-21",
+              279.0
+            ],
+            [
+              "2026-09-22",
+              279.0
+            ],
+            [
+              "2026-09-23",
+              279.0
+            ],
+            [
+              "2026-09-24",
+              279.0
+            ],
+            [
+              "2026-09-25",
+              279.0
+            ],
+            [
+              "2026-09-26",
+              279.0
+            ],
+            [
+              "2026-09-27",
+              279.0
+            ],
+            [
+              "2026-09-28",
+              279.0
+            ],
+            [
+              "2026-09-29",
+              279.0
+            ],
+            [
+              "2026-09-30",
+              279.0
+            ],
+            [
+              "2026-10-01",
+              279.0
+            ],
+            [
+              "2026-10-02",
+              279.0
+            ],
+            [
+              "2026-10-03",
+              279.0
+            ]
+          ]
+        },
+        {
+          "name": "FlexVolt 60V handheld axial blower — bare-tool option",
+          "model": "DCBL770X1",
+          "sku": "ADSS-DCBL770X1",
+          "retailer": "Alberta Drywall",
+          "url": "https://www.albertadrywall.com/products/dewalt-dcbl770x1",
+          "price": 297,
+          "was": null,
+          "stock": "Bare-tool option of a $499 kit — 3 in stock at 6030 50 St NW, Edmonton; KMS's DCBL772B bare blower is $69 cheaper",
+          "history": [
+            [
+              "2026-09-19",
+              297.0
+            ],
+            [
+              "2026-09-20",
+              297.0
+            ],
+            [
+              "2026-09-21",
+              297.0
+            ],
+            [
+              "2026-09-22",
+              297.0
+            ],
+            [
+              "2026-09-23",
+              297.0
+            ],
+            [
+              "2026-09-24",
+              297.0
+            ],
+            [
+              "2026-09-25",
+              297.0
+            ],
+            [
+              "2026-09-26",
+              297.0
+            ],
+            [
+              "2026-09-27",
+              297.0
+            ],
+            [
+              "2026-09-28",
+              297.0
+            ],
+            [
+              "2026-09-29",
+              297.0
+            ],
+            [
+              "2026-09-30",
+              297.0
+            ],
+            [
+              "2026-10-01",
+              297.0
+            ],
+            [
+              "2026-10-02",
+              297.0
+            ],
+            [
+              "2026-10-03",
+              297.0
+            ]
+          ]
+        },
+        {
+          "name": "FlexVolt 60V 15\" string trimmer — bare-tool option",
+          "model": "DCST970X1",
+          "sku": "ADSS-DCST970X1",
+          "retailer": "Alberta Drywall",
+          "url": "https://www.albertadrywall.com/products/dewalt-flexvolt-60v-max-cordless-string-trimmer",
+          "price": 279,
+          "was": null,
+          "stock": "Bare-tool option of a $399 kit — 4 in stock at 6030 50 St NW, Edmonton; Home Depot's DCST970B bare tool is $10 cheaper",
+          "history": [
+            [
+              "2026-09-20",
+              279.0
+            ],
+            [
+              "2026-09-21",
+              279.0
+            ],
+            [
+              "2026-09-22",
+              279.0
+            ],
+            [
+              "2026-09-23",
+              279.0
+            ],
+            [
+              "2026-09-24",
+              279.0
+            ],
+            [
+              "2026-09-25",
+              279.0
+            ],
+            [
+              "2026-09-26",
+              279.0
+            ],
+            [
+              "2026-09-27",
+              279.0
+            ],
+            [
+              "2026-09-28",
+              279.0
+            ],
+            [
+              "2026-09-29",
+              279.0
+            ],
+            [
+              "2026-09-30",
+              279.0
+            ],
+            [
+              "2026-10-01",
+              279.0
+            ],
+            [
+              "2026-10-02",
+              279.0
+            ],
+            [
+              "2026-10-03",
+              279.0
+            ]
+          ]
+        },
+        {
+          "name": "21\" single-stage snow blower kit (2 × 4Ah + 2 chargers) — refurbished",
+          "model": "DCSNP2142Y2R-CAR",
+          "sku": "ADSS-DCSNP2142Y2R",
+          "retailer": "Alberta Drywall",
+          "url": "https://www.albertadrywall.com/products/dewalt-21-60v-max-single-stage-snow-blower-kit",
+          "price": 1099,
+          "was": null,
+          "stock": "Refurbished by DeWalt — 3 in stock at 6030 50 St NW, Edmonton; KMS lists the new DCSNP2142Y2-CA at $1,349.99",
+          "history": [
+            [
+              "2026-09-20",
+              1099.0
+            ],
+            [
+              "2026-09-21",
+              1099.0
+            ],
+            [
+              "2026-09-22",
+              1099.0
+            ],
+            [
+              "2026-09-23",
+              1099.0
+            ],
+            [
+              "2026-09-24",
+              1099.0
+            ],
+            [
+              "2026-09-25",
+              1099.0
+            ],
+            [
+              "2026-09-26",
+              1099.0
+            ],
+            [
+              "2026-09-27",
+              1099.0
+            ],
+            [
+              "2026-09-28",
+              1099.0
+            ],
+            [
+              "2026-09-29",
+              1099.0
+            ],
+            [
+              "2026-09-30",
+              1099.0
+            ],
+            [
+              "2026-10-01",
+              1099.0
+            ],
+            [
+              "2026-10-02",
+              1099.0
+            ],
+            [
+              "2026-10-03",
+              1099.0
+            ]
+          ]
+        },
+        {
+          "name": "60V FlexVolt backpack blower — bare tool",
+          "model": "DCBL570B",
+          "sku": "1001907194",
+          "url": "https://www.homedepot.ca/product/dewalt-60v-flexvolt-backpack-blower-tool-only/1001907194",
+          "price": 698,
+          "was": 759,
+          "stock": "0 on the shelf at Windermere, but free shipping and free ship to store, holding at 49 online; 8% off",
+          "history": [
+            [
+              "2026-09-21",
+              698.0
+            ],
+            [
+              "2026-09-22",
+              698.0
+            ],
+            [
+              "2026-09-23",
+              698.0
+            ],
+            [
+              "2026-09-24",
+              698.0
+            ],
+            [
+              "2026-09-25",
+              698.0
+            ],
+            [
+              "2026-09-26",
+              698.0
+            ],
+            [
+              "2026-09-27",
+              698.0
+            ],
+            [
+              "2026-09-28",
+              698.0
+            ],
+            [
+              "2026-09-29",
+              698.0
+            ],
+            [
+              "2026-09-30",
+              698.0
+            ],
+            [
+              "2026-10-01",
+              698.0
+            ],
+            [
+              "2026-10-02",
+              698.0
+            ],
+            [
+              "2026-10-03",
+              698.0
+            ]
+          ]
+        },
+        {
+          "name": "60V MAX 1000 PSI power cleaner — bare tool",
+          "model": "DCPW1000B",
+          "sku": "1001857145",
+          "url": "https://www.homedepot.ca/product/dewalt-dw-60v-max-1000-psi-power-cleaner-kit-tool-only/1001857145",
+          "price": 298,
+          "was": 329,
+          "stock": "In stock at Windermere — aisle 1, bay 014; holding at 5 on the shelf, 19 online; 9% off, and KMS ties at $298",
+          "history": [
+            [
+              "2026-09-21",
+              298.0
+            ],
+            [
+              "2026-09-22",
+              298.0
+            ],
+            [
+              "2026-09-23",
+              298.0
+            ],
+            [
+              "2026-09-24",
+              298.0
+            ],
+            [
+              "2026-09-25",
+              298.0
+            ],
+            [
+              "2026-09-26",
+              298.0
+            ],
+            [
+              "2026-09-27",
+              298.0
+            ],
+            [
+              "2026-09-28",
+              298.0
+            ],
+            [
+              "2026-09-29",
+              298.0
+            ],
+            [
+              "2026-09-30",
+              298.0
+            ],
+            [
+              "2026-10-01",
+              298.0
+            ],
+            [
+              "2026-10-02",
+              298.0
+            ],
+            [
+              "2026-10-03",
+              298.0
+            ]
+          ]
+        },
+        {
+          "name": "26\" hedge trimmer — bare tool",
+          "model": "DCHT870B",
+          "sku": "1001688484",
+          "url": "https://www.homedepot.ca/product/dewalt-60v-max-fv-lithium-ion-brushless-cordless-26-inch-hedge-trimmer-tool-only/1001688484",
+          "price": 268,
+          "was": 328,
+          "stock": "In stock at Windermere — aisle 1, bay 014; holding at 5 on the shelf, 78 online; 18% off, and $60 under KMS",
+          "history": [
+            [
+              "2026-09-22",
+              268.0
+            ],
+            [
+              "2026-09-23",
+              268.0
+            ],
+            [
+              "2026-09-24",
+              268.0
+            ],
+            [
+              "2026-09-25",
+              268.0
+            ],
+            [
+              "2026-09-26",
+              268.0
+            ],
+            [
+              "2026-09-27",
+              268.0
+            ],
+            [
+              "2026-09-28",
+              268.0
+            ],
+            [
+              "2026-09-29",
+              268.0
+            ],
+            [
+              "2026-09-30",
+              268.0
+            ],
+            [
+              "2026-10-01",
+              268.0
+            ],
+            [
+              "2026-10-02",
+              268.0
+            ],
+            [
+              "2026-10-03",
+              268.0
+            ]
+          ]
+        },
+        {
+          "name": "15\" string trimmer — bare tool",
+          "model": "DCST970B",
+          "sku": "1001537503",
+          "url": "https://www.homedepot.ca/product/dewalt-60v-max-flexvolt-lithium-ion-cordless-brushless-15-inch-string-trimmer-tool-only/1001537503",
+          "price": 269,
+          "was": null,
+          "stock": "Not sold in-store — free ship to Windermere, holding at 10 online; $10 under Alberta Drywall's DCST970X1 bare tool",
+          "history": [
+            [
+              "2026-09-22",
+              269.0
+            ],
+            [
+              "2026-09-23",
+              269.0
+            ],
+            [
+              "2026-09-24",
+              269.0
+            ],
+            [
+              "2026-09-25",
+              269.0
+            ],
+            [
+              "2026-09-26",
+              269.0
+            ],
+            [
+              "2026-09-27",
+              269.0
+            ],
+            [
+              "2026-09-28",
+              269.0
+            ],
+            [
+              "2026-09-29",
+              269.0
+            ],
+            [
+              "2026-09-30",
+              269.0
+            ],
+            [
+              "2026-10-01",
+              269.0
+            ],
+            [
+              "2026-10-02",
+              269.0
+            ],
+            [
+              "2026-10-03",
+              269.0
+            ]
+          ]
+        },
+        {
+          "name": "Handheld axial blower — bare tool",
+          "model": "DCBL770B",
+          "sku": "1001511829",
+          "url": "https://www.homedepot.ca/product/dewalt-60v-max-flexvolt-lithium-ion-cordless-brushless-handheld-leaf-blower-tool-only/1001511829",
+          "price": 239,
+          "was": null,
+          "stock": "Not sold in-store — free ship to Windermere, 63 online; KMS's newer DCBL772B bare blower is $11 less",
+          "history": [
+            [
+              "2026-09-22",
+              239.0
+            ],
+            [
+              "2026-09-23",
+              239.0
+            ],
+            [
+              "2026-09-24",
+              239.0
+            ],
+            [
+              "2026-09-25",
+              239.0
+            ],
+            [
+              "2026-09-26",
+              239.0
+            ],
+            [
+              "2026-09-27",
+              239.0
+            ],
+            [
+              "2026-09-28",
+              239.0
+            ],
+            [
+              "2026-09-29",
+              239.0
+            ],
+            [
+              "2026-09-30",
+              239.0
+            ],
+            [
+              "2026-10-01",
+              239.0
+            ],
+            [
+              "2026-10-02",
+              239.0
+            ],
+            [
+              "2026-10-03",
+              239.0
+            ]
+          ]
+        },
+        {
+          "name": "60V MAX telescoping pole saw — bare tool",
+          "model": "DCPS671B",
+          "sku": "1001907199",
+          "url": "https://www.homedepot.ca/product/p/1001907199",
+          "price": 499,
+          "was": null,
+          "stock": "Not sold in-store — free ship to Windermere, holding at 31 online; regular price, no markdown",
+          "history": [
+            [
+              "2026-09-28",
+              499.0
+            ],
+            [
+              "2026-09-29",
+              499.0
+            ],
+            [
+              "2026-09-30",
+              499.0
+            ],
+            [
+              "2026-10-01",
+              499.0
+            ],
+            [
+              "2026-10-02",
+              499.0
+            ],
+            [
+              "2026-10-03",
+              499.0
+            ]
+          ]
+        },
+        {
+          "name": "16\" chainsaw — bare tool",
+          "model": "DCCS670B",
+          "sku": "1001530916",
+          "url": "https://www.homedepot.ca/product/dewalt-60v-max-flexvolt-lithium-ion-cordless-brushless-16-inch-chainsaw-tool-only/1001530916",
+          "price": 419,
+          "was": null,
+          "stock": "Not sold in-store — free shipping and free ship to Windermere, holding at 34 online; KMS has the same bare tool at $348",
+          "history": [
+            [
+              "2026-09-28",
+              419.0
+            ],
+            [
+              "2026-09-29",
+              419.0
+            ],
+            [
+              "2026-09-30",
+              419.0
+            ],
+            [
+              "2026-10-01",
+              419.0
+            ],
+            [
+              "2026-10-02",
+              419.0
+            ],
+            [
+              "2026-10-03",
+              419.0
+            ]
+          ]
+        },
+        {
+          "name": "16\" chainsaw — bare tool",
+          "model": "DCCS670B",
+          "sku": "DEW-DCCS670B",
+          "retailer": "KMS Tools",
+          "url": "https://www.kmstools.com/dewalt-flexvolt-60v-max-cordless-chainsaw.html",
+          "price": 348,
+          "was": null,
+          "stock": "MAP $348 — in stock online, holding at 2 at Abbotsford; $71 under Home Depot's $419 for the identical bare tool",
+          "history": [
+            [
+              "2026-09-29",
+              348.0
+            ],
+            [
+              "2026-09-30",
+              348.0
+            ],
+            [
+              "2026-10-01",
+              348.0
+            ],
+            [
+              "2026-10-02",
+              348.0
+            ],
+            [
+              "2026-10-03",
+              348.0
+            ]
+          ]
+        },
+        {
+          "name": "60V axial blower — bare tool",
+          "model": "DCBL772B",
+          "sku": "DEW-DCBL772B",
+          "retailer": "KMS Tools",
+          "url": "https://www.kmstools.com/dewalt-blower-axial-60v-bl-tool-only.html",
+          "price": 228,
+          "was": null,
+          "stock": "MAP $228 — in stock online, holding at 3 at Abbotsford; the cheapest 60V handheld blower on the board, $11 under Home Depot's older DCBL770B",
+          "history": [
+            [
+              "2026-09-29",
+              228.0
+            ],
+            [
+              "2026-09-30",
+              228.0
+            ],
+            [
+              "2026-10-01",
+              228.0
+            ],
+            [
+              "2026-10-02",
+              228.0
+            ],
+            [
+              "2026-10-03",
+              228.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "husky",
+      "retailer": "Home Depot",
+      "name": "Husky Mobile Workbench — 61\" &amp; 72\"",
+      "rule": "Flag 61\" ≤ $999 · 72\" ≤ $1,399",
+      "unit": null,
+      "items": [
+        {
+          "name": "61\" · 10-drawer standard-duty · plastic bin storage drawer · gloss white",
+          "model": "H61MWC10SRWHT",
+          "sku": "1001581627",
+          "url": "https://www.homedepot.ca/product/husky-standard-duty-61-inch-w-10-drawer-mobile-workbench-with-plastic-bin-storage-drawer-in-gloss-white/1001581627",
+          "price": 928,
+          "was": null,
+          "stock": "0 on the shelf at Windermere and 0 in the online pool, but still buyable — add-to-cart with scheduled delivery or nearby-store pickup; still the only bench inside its target",
+          "history": [
+            [
+              "2026-09-10",
+              928.0
+            ],
+            [
+              "2026-09-11",
+              928.0
+            ],
+            [
+              "2026-09-12",
+              928.0
+            ],
+            [
+              "2026-09-13",
+              928.0
+            ],
+            [
+              "2026-09-14",
+              928.0
+            ],
+            [
+              "2026-09-15",
+              928.0
+            ],
+            [
+              "2026-09-16",
+              928.0
+            ],
+            [
+              "2026-09-17",
+              928.0
+            ],
+            [
+              "2026-09-18",
+              928.0
+            ],
+            [
+              "2026-09-19",
+              928.0
+            ],
+            [
+              "2026-09-20",
+              928.0
+            ],
+            [
+              "2026-09-21",
+              928.0
+            ],
+            [
+              "2026-09-22",
+              928.0
+            ],
+            [
+              "2026-09-23",
+              928.0
+            ],
+            [
+              "2026-09-24",
+              928.0
+            ],
+            [
+              "2026-09-25",
+              928.0
+            ],
+            [
+              "2026-09-26",
+              928.0
+            ],
+            [
+              "2026-09-27",
+              928.0
+            ],
+            [
+              "2026-09-28",
+              928.0
+            ],
+            [
+              "2026-09-29",
+              928.0
+            ],
+            [
+              "2026-09-30",
+              928.0
+            ],
+            [
+              "2026-10-01",
+              928.0
+            ],
+            [
+              "2026-10-02",
+              928.0
+            ],
+            [
+              "2026-10-03",
+              928.0
+            ]
+          ]
+        },
+        {
+          "name": "72\" × 24\" · 15-drawer · wood top · matte black",
+          "model": "H72MWC15BLK",
+          "sku": "1001898835",
+          "url": "https://www.homedepot.ca/product/husky-heavy-duty-72-inch-w-x-24-inch-d-15-drawer-mobile-workbench-with-wood-top-in-matte-black/1001898835",
+          "price": 1548,
+          "was": 1898,
+          "stock": "Out of stock online and at Windermere with add-to-cart disabled — not sold in-store",
+          "status": "gone",
+          "history": [
+            [
+              "2026-09-08",
+              1548.0
+            ],
+            [
+              "2026-09-09",
+              1548.0
+            ],
+            [
+              "2026-09-10",
+              1548.0
+            ],
+            [
+              "2026-09-11",
+              1548.0
+            ],
+            [
+              "2026-09-12",
+              1548.0
+            ],
+            [
+              "2026-09-13",
+              1548.0
+            ],
+            [
+              "2026-09-14",
+              1548.0
+            ],
+            [
+              "2026-09-15",
+              1548.0
+            ],
+            [
+              "2026-09-16",
+              1548.0
+            ],
+            [
+              "2026-09-17",
+              1548.0
+            ],
+            [
+              "2026-09-18",
+              1548.0
+            ],
+            [
+              "2026-09-19",
+              1548.0
+            ],
+            [
+              "2026-09-20",
+              1548.0
+            ],
+            [
+              "2026-09-21",
+              1548.0
+            ],
+            [
+              "2026-09-22",
+              1548.0
+            ],
+            [
+              "2026-09-23",
+              1548.0
+            ],
+            [
+              "2026-09-24",
+              1548.0
+            ],
+            [
+              "2026-09-25",
+              1548.0
+            ],
+            [
+              "2026-09-26",
+              1548.0
+            ],
+            [
+              "2026-09-27",
+              1548.0
+            ],
+            [
+              "2026-09-28",
+              1548.0
+            ],
+            [
+              "2026-09-29",
+              1548.0
+            ],
+            [
+              "2026-09-30",
+              1548.0
+            ],
+            [
+              "2026-10-01",
+              1548.0
+            ],
+            [
+              "2026-10-02",
+              1548.0
+            ],
+            [
+              "2026-10-03",
+              1548.0
+            ]
+          ]
+        },
+        {
+          "name": "72\" × 24\" · 15-drawer · wood top · matte grey",
+          "model": "H72MWC15GRY",
+          "sku": "1001898837",
+          "url": "https://www.homedepot.ca/product/husky-heavy-duty-72-inch-w-x-24-inch-d-15-drawer-mobile-workbench-with-wood-top-in-matte-gray/1001898837",
+          "price": 1548,
+          "was": 1898,
+          "stock": "Out of stock online for a second day — add-to-cart disabled, 0 in the online pool and not sold in-store",
+          "history": [
+            [
+              "2026-09-11",
+              1548.0
+            ],
+            [
+              "2026-09-12",
+              1548.0
+            ],
+            [
+              "2026-09-13",
+              1548.0
+            ],
+            [
+              "2026-09-14",
+              1548.0
+            ],
+            [
+              "2026-09-15",
+              1548.0
+            ],
+            [
+              "2026-09-16",
+              1548.0
+            ],
+            [
+              "2026-09-17",
+              1548.0
+            ],
+            [
+              "2026-09-18",
+              1548.0
+            ],
+            [
+              "2026-09-19",
+              1548.0
+            ],
+            [
+              "2026-09-20",
+              1548.0
+            ],
+            [
+              "2026-09-21",
+              1548.0
+            ],
+            [
+              "2026-09-22",
+              1548.0
+            ],
+            [
+              "2026-09-23",
+              1548.0
+            ],
+            [
+              "2026-09-24",
+              1548.0
+            ],
+            [
+              "2026-09-25",
+              1548.0
+            ],
+            [
+              "2026-09-26",
+              1548.0
+            ],
+            [
+              "2026-09-27",
+              1548.0
+            ],
+            [
+              "2026-09-28",
+              1548.0
+            ],
+            [
+              "2026-09-29",
+              1548.0
+            ],
+            [
+              "2026-09-30",
+              1548.0
+            ],
+            [
+              "2026-10-01",
+              1548.0
+            ],
+            [
+              "2026-10-02",
+              1548.0
+            ],
+            [
+              "2026-10-03",
+              1548.0
+            ]
+          ],
+          "status": "gone"
+        },
+        {
+          "name": "72\" × 24\" · 15-drawer · wood top · matte white",
+          "model": "H72MWC15WHT",
+          "sku": "1001898839",
+          "url": "https://www.homedepot.ca/product/husky-heavy-duty-72-inch-w-x-24-inch-d-15-drawer-mobile-workbench-with-wood-top-in-matte-white/1001898839",
+          "price": 1548,
+          "was": 1898,
+          "stock": "Not sold in-store — add-to-cart enabled with flat-rate delivery, holding at 15 online; the only buyable 72-inch heavy-duty colour, 18% off but still $149 over the $1,399 line",
+          "history": [
+            [
+              "2026-09-30",
+              1548.0
+            ],
+            [
+              "2026-10-01",
+              1548.0
+            ],
+            [
+              "2026-10-02",
+              1548.0
+            ],
+            [
+              "2026-10-03",
+              1548.0
+            ]
+          ]
+        },
+        {
+          "name": "72\" standard-duty · 10-drawer · solid wood top · gloss red",
+          "model": "H72MWC10RED",
+          "sku": "1001893870",
+          "url": "https://www.homedepot.ca/product/husky-standard-duty-72-inch-w-10-drawer-mobile-workbench-with-solid-wood-top-in-gloss-red/1001893870",
+          "price": 1198,
+          "was": null,
+          "stock": "Not sold in-store — flat-rate delivery; holding at 25 available online",
+          "history": [
+            [
+              "2026-09-09",
+              1198.0
+            ],
+            [
+              "2026-09-10",
+              1198.0
+            ],
+            [
+              "2026-09-11",
+              1198.0
+            ],
+            [
+              "2026-09-12",
+              1198.0
+            ],
+            [
+              "2026-09-13",
+              1198.0
+            ],
+            [
+              "2026-09-14",
+              1198.0
+            ],
+            [
+              "2026-09-15",
+              1198.0
+            ],
+            [
+              "2026-09-16",
+              1198.0
+            ],
+            [
+              "2026-09-17",
+              1198.0
+            ],
+            [
+              "2026-09-18",
+              1198.0
+            ],
+            [
+              "2026-09-19",
+              1198.0
+            ],
+            [
+              "2026-09-20",
+              1198.0
+            ],
+            [
+              "2026-09-21",
+              1198.0
+            ],
+            [
+              "2026-09-22",
+              1198.0
+            ],
+            [
+              "2026-09-23",
+              1198.0
+            ],
+            [
+              "2026-09-24",
+              1198.0
+            ],
+            [
+              "2026-09-25",
+              1198.0
+            ],
+            [
+              "2026-09-26",
+              1198.0
+            ],
+            [
+              "2026-09-27",
+              1198.0
+            ],
+            [
+              "2026-09-28",
+              1198.0
+            ],
+            [
+              "2026-09-29",
+              1198.0
+            ],
+            [
+              "2026-09-30",
+              1198.0
+            ],
+            [
+              "2026-10-01",
+              1198.0
+            ],
+            [
+              "2026-10-02",
+              1198.0
+            ],
+            [
+              "2026-10-03",
+              1198.0
+            ]
+          ]
+        },
+        {
+          "name": "72\" standard-duty · 10-drawer · solid wood top · gloss black",
+          "model": "H72MWC10BLK",
+          "sku": "1001755729",
+          "url": "https://www.homedepot.ca/product/husky-standard-duty-72-inch-w-10-drawer-mobile-workbench-with-solid-wood-top-in-gloss-black/1001755729",
+          "price": 1198,
+          "was": null,
+          "stock": "Not sold in-store — add-to-cart enabled with flat-rate delivery, holding at 125 available online; inside the 72-inch target, a twin of the gloss red at the same $1,198",
+          "history": [
+            [
+              "2026-10-01",
+              1198.0
+            ],
+            [
+              "2026-10-02",
+              1198.0
+            ],
+            [
+              "2026-10-03",
+              1198.0
+            ]
+          ]
+        },
+        {
+          "name": "61\" × 23\" · 15-drawer · solid wood top · matte blue",
+          "model": "H61MWC15HPBLU",
+          "sku": "1001898842",
+          "url": "https://www.homedepot.ca/product/husky-heavy-duty-61-inch-w-x-23-inch-d-15-drawer-mobile-workbench-with-solid-wood-top-in-matte-blue/1001898842",
+          "price": 1198,
+          "was": null,
+          "stock": "Not sold in-store — flat-rate delivery, ship-to-store still not offered; holding at 2 online",
+          "history": [
+            [
+              "2026-09-09",
+              1198.0
+            ],
+            [
+              "2026-09-10",
+              1198.0
+            ],
+            [
+              "2026-09-11",
+              1198.0
+            ],
+            [
+              "2026-09-12",
+              1198.0
+            ],
+            [
+              "2026-09-13",
+              1198.0
+            ],
+            [
+              "2026-09-14",
+              1198.0
+            ],
+            [
+              "2026-09-15",
+              1198.0
+            ],
+            [
+              "2026-09-16",
+              1198.0
+            ],
+            [
+              "2026-09-17",
+              1198.0
+            ],
+            [
+              "2026-09-18",
+              1198.0
+            ],
+            [
+              "2026-09-19",
+              1198.0
+            ],
+            [
+              "2026-09-20",
+              1198.0
+            ],
+            [
+              "2026-09-21",
+              1198.0
+            ],
+            [
+              "2026-09-22",
+              1198.0
+            ],
+            [
+              "2026-09-23",
+              1198.0
+            ],
+            [
+              "2026-09-24",
+              1198.0
+            ],
+            [
+              "2026-09-25",
+              1198.0
+            ],
+            [
+              "2026-09-26",
+              1198.0
+            ],
+            [
+              "2026-09-27",
+              1198.0
+            ],
+            [
+              "2026-09-28",
+              1198.0
+            ],
+            [
+              "2026-09-29",
+              1198.0
+            ],
+            [
+              "2026-09-30",
+              1198.0
+            ],
+            [
+              "2026-10-01",
+              1198.0
+            ],
+            [
+              "2026-10-02",
+              1198.0
+            ],
+            [
+              "2026-10-03",
+              1198.0
+            ]
+          ]
+        },
+        {
+          "name": "61\" × 23\" · 15-drawer · solid wood top · matte black",
+          "model": "H61MWC15HP",
+          "sku": "1001653248",
+          "url": "https://www.homedepot.ca/product/husky-heavy-duty-61-inch-w-x-23-inch-d-15-drawer-mobile-workbench-with-solid-wood-top-in-matte-black/1001653248",
+          "price": 1198,
+          "was": null,
+          "stock": "0 on the shelf at Windermere — scheduled delivery or nearby-store pickup, online pool refilled again from 80 to 86",
+          "history": [
+            [
+              "2026-09-08",
+              1198.0
+            ],
+            [
+              "2026-09-09",
+              1198.0
+            ],
+            [
+              "2026-09-10",
+              1198.0
+            ],
+            [
+              "2026-09-11",
+              1198.0
+            ],
+            [
+              "2026-09-12",
+              1198.0
+            ],
+            [
+              "2026-09-13",
+              1198.0
+            ],
+            [
+              "2026-09-14",
+              1198.0
+            ],
+            [
+              "2026-09-15",
+              1198.0
+            ],
+            [
+              "2026-09-16",
+              1198.0
+            ],
+            [
+              "2026-09-17",
+              1198.0
+            ],
+            [
+              "2026-09-18",
+              1198.0
+            ],
+            [
+              "2026-09-19",
+              1198.0
+            ],
+            [
+              "2026-09-20",
+              1198.0
+            ],
+            [
+              "2026-09-21",
+              1198.0
+            ],
+            [
+              "2026-09-22",
+              1198.0
+            ],
+            [
+              "2026-09-23",
+              1198.0
+            ],
+            [
+              "2026-09-24",
+              1198.0
+            ],
+            [
+              "2026-09-25",
+              1198.0
+            ],
+            [
+              "2026-09-26",
+              1198.0
+            ],
+            [
+              "2026-09-27",
+              1198.0
+            ],
+            [
+              "2026-09-28",
+              1198.0
+            ],
+            [
+              "2026-09-29",
+              1198.0
+            ],
+            [
+              "2026-09-30",
+              1198.0
+            ],
+            [
+              "2026-10-01",
+              1198.0
+            ],
+            [
+              "2026-10-02",
+              1198.0
+            ],
+            [
+              "2026-10-03",
+              1198.0
+            ]
+          ]
+        },
+        {
+          "name": "61\" × 23\" · 10-drawer 1-door · flip-up pegboard · matte grey",
+          "model": "H61MWC10P",
+          "sku": "1001631289",
+          "url": "https://www.homedepot.ca/product/husky-heavy-duty-61-inch-w-x-23-inch-d-10-drawer-1-door-mobile-workbench-with-flip-up-pegboard-in-matte-gray/1001631289",
+          "price": null,
+          "was": null,
+          "stock": "Unavailable in your area (page model H61MWC10PBGRY)",
+          "status": "gone",
+          "history": []
+        },
+        {
+          "name": "61\" · 15-drawer · solid wood top · matte grey / carbon fibre trim",
+          "model": "H61MWC15CF",
+          "sku": "1001918489",
+          "url": "https://www.homedepot.ca/product/husky-heavy-duty-61-in-w-15-drawer-mobile-workbench-w-solid-wood-top-in-matte-gray-w-carbon-fiber-trim/1001918489",
+          "price": null,
+          "was": null,
+          "stock": "Unavailable in your area (page model H61MWC15HPGRYCF)",
+          "status": "gone",
+          "history": []
+        }
+      ]
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-10-03",
+      "text": "A twenty-first straight day without a single price moving anywhere on the board — all 55 priced rows across Home Depot, KMS, Grainger, Walmart, Amazon and Alberta Drywall read back at their last-seen price — so no target was newly cleared and the standings are exactly yesterday's: the DCB609-2 9.0Ah 2-pack is still the best value anywhere at $23.78/Ah and the only pack inside the $24/Ah strong-buy line, the $328 DCB612 at KMS and Walmart still ties as the cheapest 12Ah at $27.33/Ah, and the $928 gloss-white 61-inch is still the only bench inside the 61-inch target. What moved is supply, and mostly in the right direction: Home Depot's DCB606 online pool nearly doubled from 51 to 99, the matte-black 61-inch Husky bench refilled again from 80 to 86, the DCS578B shelf count at Windermere rose from 8 to 9, and KMS held every Abbotsford count for the first time in days — against the DCBL777Y1 blower kit thinning again from 3 online to 1, the DCB615 15Ah from 6 to 5, and Walmart's DCB612 delivery quote slipping another day to Fri Oct 16. Nothing recovered and nothing new earned a row: the DCB612 at Home Depot is fully out for a sixth day and the matte-grey 72-inch bench is out for a second, leaving the matte-white at $1,548 as the only buyable 72-inch heavy-duty colour; the two battery sweeps returned 114 and 120 results whose untracked markdowns are all chargers, adaptors, a jobsite radio and 20V MAX packs, with no 60V pack or bare 60V tool among them; the Husky searches returned 11 and 25 results whose only new mobile workbenches are a 41-inch, a 52-inch and a $3,398 professional-duty 72-inch; Home Depot's Must-See Deals, Pro Savings Event and 59-item Depot Drop all still end Oct 7; and the Flipp sweep confirms KMS's Oct 1 – Nov 1 flyer still carrying its three identified FlexVolt items at straight MAP, with UFA's $499.99 chainsaw kit to Oct 13 still beaten by Home Depot's $498. Canadian Tire and Rona were re-swept and still carry no 60V FlexVolt at all."
+    },
+    {
+      "date": "2026-10-02",
+      "text": "A twentieth straight day without a single Home Depot price moving — all 39 of its SKUs read back at their last-seen price with every one of the sixteen Windermere shelf counts unchanged — but the standstill broke on Amazon, where the DCB609 9.0Ah pack was cut from $334 to $305.66 as the buy box passed to Fastmedia (ship USA), making it the cheapest DCB609 anywhere at $33.34 under Home Depot, though at $33.96/Ah it is nowhere near the $28/Ah flag and free delivery has slipped out to Oct 23 – Nov 3. No target was newly cleared: the DCB609-2 9.0Ah 2-pack is still the best value on the board at $23.78/Ah and the only pack inside the $24/Ah strong-buy line, the $328 DCB612 at KMS and Walmart still ties as the cheapest 12Ah at $27.33/Ah, and the $928 gloss-white 61-inch is still the only bench inside the 61-inch target. The Husky news is a loss: the matte-grey 72-inch heavy-duty bench has gone out of stock online again after exactly one day back, add-to-cart disabled, so it rejoins the matte-black twin off the board and the matte-white at $1,548 is once more the only buyable 72-inch heavy-duty colour, while the 61-inch matte-blue thinned from 3 online to 2 and the DCBL777Y1 blower kit halved from 6 to 3. Nothing new earned a row — the 97-result 60V battery sweep found a markdown on none of the 79 untracked results when each was priced against the store-7268 feed, and the Husky searches collapsed to 7 and 12 results with no mobile workbench at or under either target — and the one open thread closes cleanly: KMS's new monthly flyer, Oct 1 – Nov 1, carries three FlexVolt items that are all now identified and all at straight MAP with no discount, the DCS520T1 tracksaw kit at $799, the 8¼-inch table saw at $859 and the 9-inch cut-off saw kit at $1,349, so they are leads rather than rows. Elsewhere KMS, Grainger, Walmart and all seven Alberta Drywall rows were flat on price, Home Depot's Must-See Deals week and Pro Savings Event both still end Oct 7, and Canadian Tire and Rona were re-swept and still carry no 60V FlexVolt at all."
+    },
+    {
+      "date": "2026-10-01",
+      "text": "A nineteenth straight day without a single tracked price moving — all 54 rows that carried a price coming into today, across Home Depot, KMS, Grainger, Walmart, Amazon and Alberta Drywall, read back at their last-seen price — so the DCB609-2 9.0Ah 2-pack is still the best value on the board at $23.78/Ah and the only pack inside the $24/Ah strong-buy line, and the $328 DCB612 at KMS and Walmart still ties as the cheapest 12Ah at $27.33/Ah. The movement is all on the Husky side and it runs the right way for once. The matte-grey 72-inch heavy-duty bench is buyable again at $1,548 from $1,898 with add-to-cart restored after exactly one day out, so it comes off the gone list and sits alongside the matte-white as a purchasable 72-inch heavy-duty colour — though it is down to a single unit online and, at $1,548, still $149 above the $1,399 line, as are both its twins. More usefully the sweep turned up a 72-inch colour the watch had never carried: the standard-duty 10-drawer H72MWC10BLK in gloss black at $1,198 with 125 online and add-to-cart enabled, a straight twin of the tracked gloss red and comfortably inside the 72-inch target. It is added, and it is the only new row today. The $928 gloss-white 61-inch is still the only bench inside the 61-inch target. Against that, two small losses at Home Depot: the DCB609-2 emptied off the Windermere shelf from 3 to 0, though add-to-cart, scheduled delivery and nearby-store pickup all still work so it holds its place, and the DCCS670X1 chainsaw kit has now lost its last fulfilment option and is shelf stock only at 2. The DCB612 stays fully out for a fourth day, the DCB606-2's online pool refilled from 45 to 99, and the 61-inch matte-blue thinned again from 4 to 3. No target was newly cleared beyond the new bench, and nothing else earned a row — the 97-result 60V battery sweep put every markdown on a SKU already tracked and none of the 70 untracked 60V results carried a was-price. KMS was flat on price and on every Abbotsford shelf count for a third day, Grainger's dated markdown reads 30 Oct for a fifteenth day, Alberta Drywall's seven rows were flat on price and stock for a tenth day, and Amazon held both prices while its delivery windows slipped about four days to Oct 13–20. Home Depot's calendar turned over: a new Must-See Deals week now ends Oct 7, the same day as the Pro Savings Event, and the Depot Drop has grown to 40 items with still no DEWALT and no Husky. Canadian Tire and Rona were re-swept and still carry no 60V FlexVolt. One thread closes: KMS's monthly flyer has expired, so the two unlabelled FlexVolt items at $278 and $428 that sat unidentified for twelve days are gone with it, and the Flipp sweep now returns a single flyer item in the postal code — UFA's DEWALT 60V 16-inch chainsaw kit at $499.99 from $579.99, running to Oct 13, which stays a lead because Home Depot has the same DCCS670X1 at $498."
+    },
+    {
+      "date": "2026-09-30",
+      "text": "An eighteenth straight day without a single tracked price moving — all 53 rows that carried a price coming into today, across Home Depot, KMS, Grainger, Walmart, Amazon and Alberta Drywall read back at their last-seen price — so the DCB609-2 9.0Ah 2-pack is still the best value on the board at $23.78/Ah and the only pack inside the $24/Ah strong-buy line, and the $328 DCB612 at KMS and Walmart still ties as the cheapest 12Ah at $27.33/Ah. The real news is on the Husky side and it cuts both ways. The matte-grey 72-inch heavy-duty bench has gone out of stock online again after exactly one day back, add-to-cart disabled, so it rejoins the matte-black twin off the board. In its place the sweep found a third colour that has never been tracked: the matte-white H72MWC15WHT at $1,548 from $1,898, 18% off, with 16 available online and add-to-cart enabled at $99 flat-rate delivery. It is added, and it is now the only 72-inch heavy-duty bench actually buyable — though at $1,548 it sits $149 above the $1,399 line, same as its twins. The $928 gloss-white 61-inch is still the only bench inside its target and still buyable by delivery, now quoted at a flat $99 rather than per-case. Against that the 61-inch matte-blue thinned from 8 online to 4. On the tool wall the day is all restock: Home Depot refilled the DCS389B from 2 on the shelf to 5, the DCG418B from 4 to 6, the DCS578B from 7 to 8 and the DCB606 from 3 to 4, and KMS's Abbotsford store went from 14 to 15 on the DCS578B and 1 to 2 on the DCCS670B. Two small losses: Home Depot's DCB612 stays fully out for a third day with add-to-cart disabled, and the DCST972X1 trimmer kit no longer offers store pickup despite holding 3 on the shelf. No target was newly cleared and nothing else earned a row — the 97-result battery sweep put every 60V markdown on a SKU already tracked, and a price check of all 78 untracked 60V/FlexVolt results against the store-7268 feed found no markdown on any of them. Alberta Drywall's seven rows were flat on price and stock for a ninth day while its three sweeps grew back to 17, 178 and 35 with nothing new. Home Depot's calendar turns over tonight: the Must-See Deals week ends today, the Pro Savings Event runs to Oct 7, and the Weekly Depot Drop holds 34 items with no DEWALT and no Husky. Canadian Tire and Rona were re-swept and still carry no 60V FlexVolt. The Flipp sweep found the same two flyers — KMS's monthly run, which ends tonight, still carrying its two unlabelled FlexVolt items at $278 and $428 with the API returning no name on either, and UFA's Sept 24 – Oct 13 flyer with the DEWALT 60V 16-inch chainsaw kit at $499.99 from $579.99, which stays a lead because Home Depot has the same DCCS670X1 at $498. One method note: Home Depot's buy boxes again would not render, so every Home Depot figure was read from the site's own store-localized product feed with the store set to 7268, verified as EDMONTON WINDERMERE, T6W 0L8."
+    },
+    {
+      "date": "2026-09-29",
+      "text": "A seventeenth straight day without a single tracked price moving — all 51 priced rows across Home Depot, KMS, Grainger, Walmart, Amazon and Alberta Drywall read back at their last-seen price — but two things broke open. First, KMS: its search page still answers 403 Forbidden, so the sweep went at the sitemap instead, which returned 55 FlexVolt/60V product pages and gave the first full read of that catalogue since the watch opened. Two rows came out of it — the DCCS670B 16-inch chainsaw bare tool at $348, $71 under Home Depot's $419 for the identical tool, and the DCBL772B 60V axial blower bare tool at $228, now the cheapest 60V handheld blower on the board and $11 under Home Depot's older DCBL770B. Neither is a listed markdown, so neither trips the 15% line, but both are the cheapest source for their tool. Second, the flyer items that have sat unidentified for ten days are identified: the Flipp flyer endpoint names every item in KMS's monthly flyer, and the two unlabelled entries at $278 and $428 are a FLEXVOLT 4½–5-inch angle grinder now $228 at 18% off and the FLEXVOLT 9Ah battery-and-charger starter kit now $389.95 at 9% off. The starter kit is the DCB609C, which Home Depot sells for $348, so it is beaten. The $228 grinder has no matching SKU in KMS's online catalogue — its DCG418B bare tool is $398 there — so it stays a flyer-only lead, and that flyer ends tomorrow, Sept 30. The rest of the day is stock, and mostly good: Home Depot's DCB609C kit restocked from 2 on the shelf to 14, the DCS578B from 1 to 7, and the matte-grey 72-inch Husky bench is buyable again at $1,548 from $1,898 with 2 online and add-to-cart restored, coming off the gone list after two days — it is 18% off but still $149 above the $1,399 line. Two small losses: the matte-black 61-inch bench has lost free ship-to-store and is delivery-only now, and Home Depot's DCB612 stays fully out at Windermere and online for a second day. The $928 gloss-white 61-inch is still the only bench inside its target and still buyable by delivery. No target was newly cleared: the DCB609-2 9.0Ah 2-pack is still the best value anywhere at $23.78/Ah and the only pack inside the $24/Ah strong-buy line, and the $328 DCB612 at KMS and Walmart still ties as the cheapest 12Ah at $27.33/Ah. Nothing else earned a row — the 115-result battery sweep put every 60V markdown on a tracked SKU, the Husky searches held at 14 and 26 with nothing new under either target, and Alberta Drywall's three sweeps shrank to 16, 168 and 34 with all seven of its rows flat. Home Depot's calendar did not turn over and a promotions check on thirteen tracked SKUs found no event pricing on any of them. Canadian Tire and Rona were re-swept and still carry no 60V FlexVolt. One method note: Home Depot's product pages would not render their buy boxes in the browser pane today, so every Home Depot figure was read from the site's own store-localized product feed with the store set to 7268, verified as EDMONTON WINDERMERE, T6W 0L8. UFA's flyer still runs to Oct 13 with the DEWALT 60V 16-inch chainsaw kit at $499.99 from $579.99, which stays a lead because Home Depot has the same DCCS670X1 at $498."
+    },
+    {
+      "date": "2026-09-28",
+      "text": "A sixteenth straight day without a single tracked price moving — all 51 priced rows across Home Depot, KMS, Grainger, Walmart, Amazon and Alberta Drywall read back at their last-seen price — but the standstill finally cost something: Home Depot's DCB612 12Ah pack now reads out of stock at Windermere and out of stock online with delivery unavailable, where yesterday it still showed limited store stock, so at $419 it is off the board. That leaves the $328 DCB612 at KMS and Walmart as the only 12Ah packs still buyable at $27.33/Ah, with Grainger's $345.99 behind them, and the DCB609-2 9.0Ah 2-pack still the best value anywhere at $23.78/Ah and the only pack inside the $24/Ah strong-buy line. Two bare 60V tools were added off the Home Depot sweep, both at regular price and neither flagging: the DCPS671B telescoping pole saw at $499 and the DCCS670B 16-inch chainsaw bare tool at $419, the latter useful because it prices the tracked DCCS670X1 kit's 9Ah pack and charger at $79. The rest of the movement is supply and cost-to-get: KMS restocked the DCS578B at Abbotsford from 9 to 14, Home Depot's DCG418B grinder went from 3 on the shelf to 4, Amazon's two rows both slipped a day to Oct 8–16, and on the Husky side the $928 gloss-white 61-inch — still the only bench inside its target, still ship-to-store unavailable — now quotes paid delivery from $100 where it quoted $60 per case yesterday, while the matte-black 61-inch quotes from $75. Nothing else earned a row: the 116-result battery sweep put every 60V markdown on a tracked SKU, the Husky searches held at 14 and 26 results with nothing new under either target, and Alberta Drywall's sweeps shrank to 19 and 177 with all seven of its rows flat on price and stock. Home Depot's calendar did not turn over — Must-See Deals still ends Sept 30, Pro Savings still ends Oct 7, and the Depot Drop grid still holds 35 items with no DEWALT and no Husky. Canadian Tire and Rona were re-swept and still carry no 60V FlexVolt. The Flipp sweep found the same two flyers: KMS's monthly run to Oct 1 with its two unlabelled FlexVolt items at $278 and $428, unidentified for a tenth day because KMS's own search page returned an empty body again, and UFA's Sept 24 – Oct 13 flyer with the DEWALT 60V 16-inch chainsaw kit at $499.99 from $579.99, which stays a lead because Home Depot has the same DCCS670X1 at $498."
+    },
+    {
+      "date": "2026-09-27",
+      "text": "A fifteenth straight day with not one tracked price moving — all 51 priced rows across Home Depot, KMS, Grainger, Walmart, Amazon and Alberta Drywall read back at their last-seen price, so the DCB609-2 9.0Ah 2-pack is still the best value on the board at $23.78/Ah and the only pack inside the $24/Ah strong-buy line, the DCB612 at $328 from both KMS and Walmart still ties as the cheapest 12Ah at $27.33/Ah, and Amazon's DCS578B holds at yesterday's $329, still the cheapest bare saw anywhere but $60 above where it sat a week ago. The day's one real change is a loss on the Husky side: the matte-grey 72-inch heavy-duty bench at $1,548 from $1,898 has gone out of stock online and reads notify-me only, so it joins the matte-black twin as gone and both 72-inch heavy-duty colours are off the board, leaving the standard-duty gloss red at $1,198 as the only 72-inch still buyable. Against that, the $928 gloss-white 61-inch — still the only bench inside its target — got easier to get: ship-to-store is still unavailable at Windermere, but the paid delivery window pulled in from Oct 1–3 to Sept 28, same $60 per case. Smaller notes: the DCB609-2 shelf count at Windermere slipped from 4 to 3, the DCED472 edger kit is down to 2 online, and the 61-inch matte-blue bench now quotes Oct 2–4 for both paid delivery and free ship to store. Nothing new earned a row — the 116-result Home Depot battery sweep put every markdown on a SKU already tracked, the 61-inch Husky search shrank from 15 results to 14 and the 72-inch held at 26 with nothing at or under target, and Alberta Drywall's sweeps were flat at 20 and 194, its only FlexVolt-labelled addition a refurbished DCD999 at $159 that is a 20V MAX tool with FlexVolt Advantage rather than a 60V tool. Home Depot's calendar did not turn over: Must-See Deals still ends Sept 30, Pro Savings still ends Oct 7, and the Depot Drop grid still holds 35 items with no DEWALT and no Husky. Canadian Tire and Rona were re-swept and still carry no 60V FlexVolt. The Flipp sweep found the same two flyers — KMS's monthly run to Oct 1 with its two unlabelled FlexVolt items at $278 and $428, unidentified for a ninth day because KMS's own search page returned an empty body again, and UFA's Sept 24 – Oct 13 flyer with the DEWALT 60V 16-inch chainsaw kit at $499.99 from $579.99, which stays a lead because Home Depot has the same DCCS670X1 at $498."
+    },
+    {
+      "date": "2026-09-26",
+      "text": "The fourteen-day standstill finally broke, and not in Mike's favour: Amazon's DCS578B bare circular saw went from $299 to $329 as the buy box passed to Impact Distribution. Delivery is now free rather than $14.94, so the landed cost moves from $313.94 to $329, and the listing reads plain in stock rather than its last unit — the week-long risk of that row vanishing is gone, but so is the discount. It is still the cheapest bare DCS578B anywhere, $40 under Home Depot's $369 and $69 under KMS's $398. Every other price on the board held: all 36 Home Depot SKUs, all three KMS rows, both Grainger packs, Walmart's DCB612 and all seven Alberta Drywall rows, so the DCB609-2 9.0Ah 2-pack is still the best value at $23.78/Ah and the only pack inside the $24/Ah strong-buy line, and the DCB612 at $328 from both KMS and Walmart still ties as the cheapest 12Ah at $27.33/Ah. The other change is a quiet loss on the Husky side: the $928 gloss-white 61-inch bench, the only bench inside its target, has lost ship-to-store at Windermere and is now paid delivery only at $60 per case for Oct 1–3, where yesterday it shipped to the store free — it is still buyable, just $60 dearer to actually get. Smaller notes: the DCB609C kit is down to 2 on the shelf from 3, Walmart's DCB612 delivery slipped again to Mon Oct 5, and the non-tracked stainless-top H72MWC15DL at $1,682 has gone out of stock online. Nothing new earned a row — the 116-result Home Depot battery sweep put every 60V markdown on a SKU already tracked, the two Husky searches (15 and 26 results) found nothing at or under target, and Alberta Drywall's three sweeps were flat at 20, 194 and 45. Home Depot's calendar did not turn over: Must-See Deals still ends Sept 30, Pro Savings still ends Oct 7, and the Depot Drop grid still holds 35 items with no DEWALT and no Husky. Canadian Tire and Rona were re-swept and still carry no 60V FlexVolt. The Flipp sweep found the same two flyers — KMS's monthly run to Oct 1 with its two unlabelled FlexVolt items at $278 and $428, unidentified for an eighth day because their clipping images sit on a blocked host and KMS's own search page returned an empty body today, and UFA's Sept 24 – Oct 13 flyer with the DEWALT 60V 16-inch chainsaw kit at $499.99 from $579.99, which stays a lead because Home Depot has the same DCCS670X1 at $498."
+    },
+    {
+      "date": "2026-09-25",
+      "text": "A thirteenth straight day with not one tracked price moving — all 49 priced rows across Home Depot, KMS, Grainger, Walmart, Amazon and Alberta Drywall read back at their last-seen price, so the DCB609-2 9.0Ah 2-pack is still the best value on the board at $23.78/Ah and the only pack inside the $24/Ah strong-buy line, the DCB612 at $328 from both KMS and Walmart still ties as the cheapest 12Ah at $27.33/Ah, and the 61-inch gloss-white Husky at $928 is still the only bench inside its target. The movement was all in supply and all small: Home Depot's DCBL777B axial blower went from 6 on the shelf to 7, the DCCS670X1 chainsaw kit now reads limited store stock after showing 0 yesterday, the DCB6112 12Ah has a delivery option again, and the DCB612 slid back to a vague limited stock from yesterday's firm 2 with delivery still unavailable. Three shipping windows slipped a day or two — Walmart's DCB612 to Fri Oct 2, Amazon's DCS578B to Oct 8–15 and its DCB609 to Oct 7–15 — and the Amazon bare saw is still down to its last unit, which remains the sharpest risk on the board since $299 is the cheapest bare DCS578B anywhere against Home Depot's $369. Nothing new earned a row: the Home Depot battery sweep put every 60V markdown on a SKU already tracked, the two Husky searches turned up nothing at or under target on sale beyond the full-price H72MWC15DL at $1,682, and Alberta Drywall's sweeps were flat at 20 FlexVolt and 194 refurbished items with a 45-result refurbished-60V pass that found no refurbished 60V bare tool beyond the two already on the board. Home Depot's calendar did not turn over — the Must-See Deals week still ends Sept 30, the Pro Savings Event still ends Oct 7, and the 35-item Depot Drop list still has no DEWALT or Husky in it. Canadian Tire's search collapsed back to 2 results after yesterday's 18, and the answer is unchanged: 12V and 20V MAX only. Rona is the same, 100 results and one 12V/20V charger. The Flipp sweep found the same two flyers as yesterday — KMS's monthly run to Oct 1 with two unlabelled FlexVolt items at $278 and $428, unidentified for a seventh day because their clipping images sit on a host both browsers refuse, and UFA's Sept 24 – Oct 13 flyer with the DEWALT 60V 16-inch chainsaw kit at $499.99 from $579.99, which stays a lead because Home Depot has the same DCCS670X1 at $498. One data note: the tracked pole saw attachment's page carries model DWOAS6PS rather than the DWOAS8PS on this board, and the edger kit's page reads DCED472X1 rather than DCED472."
+    },
+    {
+      "date": "2026-09-24",
+      "text": "A twelfth straight day with not one tracked price moving — all 51 rows across Home Depot, KMS, Grainger, Walmart, Amazon and Alberta Drywall read back at their last-seen price, so the DCB609-2 9.0Ah 2-pack is still the best value on the board at $23.78/Ah and the only pack inside the $24/Ah strong-buy line, the DCB612 at $328 from both KMS and Walmart still ties as the cheapest 12Ah at $27.33/Ah, and the 61-inch gloss-white Husky at $928 is still the only bench inside its target. What changed is the calendar: Home Depot turned its week over, so a new online-only Must-See Deals week now runs to Sept 30, the Weekly Depot Drop list shrank from 105 items to 35 with no DEWALT or Husky in it, and a new Pro Savings Event opened ending Oct 7 whose only DEWALT offers are 20V MAX give-away bundles — no 60V FlexVolt and no Husky tool-storage pricing in any of the three. The sharpest supply note is on Amazon: the $299 DCS578B bare saw, the cheapest bare one anywhere, is down from 3 units to 1 and now quotes Oct 7–14, so it may not survive the week. Against that, two things got easier to buy — the matte-grey 72-inch heavy-duty Husky bench went from 4 available to 8 at $1,548 from $1,898 (18% off, still $149 over the $1,399 line), and the DCCS670X1 chainsaw kit has ship-to-store back with 3 held at Windermere after reading delivery-only. The 61-inch gloss-white bench is thinning the other way, down to 3 online with none on the shelf. No new SKU earned a row: Home Depot's battery search (115 items) put its only markdowns on SKUs already tracked, the two Husky searches turned up nothing under target on sale beyond one new full-price H72MWC15DL at $1,682, and Alberta Drywall's sweeps grew to 20 FlexVolt and 194 refurbished items with a narrower refurbished-60V pass on top, which found no refurbished 60V bare tool beyond the two already on the board. Canadian Tire's search came back to full width after three days stuck at 2 results — 18 hits for \"dewalt 60v\", 65 for the battery search — and the answer is unchanged: every DEWALT item is 12V or 20V MAX, and the only 60V packs are Greenworks and EGO. Rona is the same, 100 results and one 12V/20V charger. The Flipp sweep found UFA Co-operative's flyer rolled into a new run, Sept 24 – Oct 13, still carrying the DEWALT 60V 16-inch chainsaw kit at $499.99 from $579.99, which stays a lead rather than a row because Home Depot has the same DCCS670X1 at $498. KMS's monthly flyer still carries the same two unlabelled FlexVolt items at $278 and $428, unidentified for a sixth day because their clipping images sit on a host both browsers refuse."
+    },
+    {
+      "date": "2026-09-23",
+      "text": "An eleventh straight day with almost nothing moving on price, and the one exception is cosmetic: Amazon's DCB609 buy box passed back from savingsculture to Impact Distribution, so the listed price rises from $328.50 to $334 but delivery is free again and the landed cost is the same $334 it has been since Sept 12 — and the listing is no longer down to its last unit. Every other tracked row at Home Depot, KMS, Grainger, Walmart, Amazon and all seven Alberta Drywall rows read back at its last-seen price, so the DCB609-2 9.0Ah 2-pack is still the best value on the board at $23.78/Ah and the only pack inside the $24/Ah strong-buy line, and the 61-inch gloss-white Husky at $928 is still the only bench inside its target. The day's good news is a restock: the matte-grey 72-inch heavy-duty Husky bench is buyable again at $1,548 from $1,898 with 4 available and free ship to Windermere, after five days marked gone — it is 18% off but still $149 above the $1,399 line, and the matte-black twin is still notify-me only. Home Depot's shelf also refilled on the DCB606, back from 0 to 3 at Windermere, though the DCB612 has slipped to limited stock with delivery unavailable and three online counts thinned (the DCBL777Y1 blower kit 25 to 18, the DCST970B trimmer 15 to 10, the DCST972B 45 to 43). No new SKU was worth adding: the Home Depot battery search put its only DeWalt markdowns on 20V packs, both Husky workbench searches turned up nothing under target on sale, and Alberta Drywall's sweeps grew to 19 FlexVolt and 179 refurbished items whose only additions — a refurbished DCV585T2R dust extractor kit at $735 and a full-price DCS577 worm-drive saw at $785 — are both beaten by rows already tracked. Two event notes: the online-only Must-See Deals week ends today, and a DEWALT MAX POWER brand event has opened at Home Depot that is entirely 20V MAX, with no 60V FlexVolt and no Husky tool storage in it. The Flipp sweep found a second flyer carrying 60V for the first time — UFA Co-operative, flyer 8139832 running to Oct 13, with a DEWALT 60V Max 16-inch chainsaw kit at $499.99 from $579.99 — but that is $1.99 above Home Depot's price for the same DCCS670X1 kit and 14% off, so it is a lead rather than a row. KMS's monthly flyer still carries the same two unlabelled FlexVolt items at $278 and $428, and they stay unidentified: the clipping images sit on f.wishabi.net, which was refused by both Chrome and the built-in browser today. Canadian Tire and Rona were re-swept and still carry no 60V FlexVolt at all."
+    },
+    {
+      "date": "2026-09-22",
+      "text": "The ten-day standstill broke, though on the wrong side: Amazon's DCS578B bare circular saw jumped from $269 to $299 after Power Tools Inc's offer disappeared, and the new buy box adds $14.94 delivery on top, so the cheapest bare DCS578B anywhere is now $299 against Home Depot's $369 and KMS's $398. On the same site the DCB609 buy box passed from Impact Distribution to savingsculture at $328.50 with $5.50 shipping and a single unit left — a $5.50 cut on paper that lands at exactly the same $334. Every other price on the board held, so the DCB609-2 9.0Ah 2-pack is still the best value at $23.78/Ah and the 61-inch gloss-white Husky at $928 is still the only bench inside its target, though it is down to 4 left online with none on the Windermere shelf. The day's find is a real flag: Home Depot's DCHT870B 26-inch hedge trimmer bare tool at $268 from $328 — 18% off, clearing the group's 15% line, with 5 on the shelf at Windermere — and two more bare 60V tools were added because they undercut rows already tracked, the DCBL770B blower at $239 against Alberta Drywall's $297 and the DCST970B 15-inch trimmer at $269 against its $279. A correction worth recording: the Home Depot store id used on the last run, 7024, is Barrie, not Windermere — Windermere is 7268 — so yesterday's Home Depot shelf counts were another store's, and today's were re-read against the right one. Everything else was quiet: KMS, Grainger and all seven Alberta Drywall rows held on price and stock, Walmart read cleanly and confirms the DCB612 at $328, both 72-inch heavy-duty Husky benches are still out, the Depot Drop week still runs to Sept 23 with no 60V or Husky pricing in it, and the Flipp sweep again found only KMS's monthly flyer with the same two unlabelled FlexVolt items at $278 and $428. Canadian Tire and Rona were re-swept and still carry no 60V FlexVolt at all."
+    },
+    {
+      "date": "2026-09-21",
+      "text": "A ninth straight day without a single tracked price moving — every row the sweep could read came back at its last-seen price, so the DCB609-2 9.0Ah 2-pack is still the best value on the board at $23.78/Ah and the 61-inch gloss-white Husky at $928 is still the only bench inside its target. The day's real change is a loss: the matte-grey 72-inch heavy-duty Husky bench has gone out of stock online again, putting both 72-inch heavy-duty colours off the board and leaving the standard-duty gloss red at $1,198 as the only 72-inch still buyable. Home Depot's search grid refused to render, so the sweep ran through the site's own search API with the store set to Windermere, and it turned up two bare 60V tools the watch had been missing — the DCBL570B backpack blower at $698 from $759 and the DCPW1000B power cleaner at $298 from $329 — both added, though at 8% and 9% off neither clears the 15% line. Walmart read cleanly after yesterday's bot check and confirms the DCB612 at $328 from Preston Hardware, so that row is verified again, while the Amazon bare saw thinned from 4 units to 3 and both 61-inch Husky benches now read 0 on the Windermere shelf though both still ship to store free. Canadian Tire, Rona, KMS, Grainger and Alberta Drywall were all re-swept with nothing new: Canadian Tire's \"dewalt 60v\" search returned only 2 items today against 140 on earlier runs, but the answer is the same — no 60V FlexVolt anywhere in its range. The Flipp sweep again found only KMS's monthly flyer (Sept 1 – Oct 1) with two unlabelled FlexVolt items at $278 and $428 that still cannot be identified."
+    },
+    {
+      "date": "2026-09-20",
+      "text": "Eighth straight day without a price move — every row the sweep could read came back at its last-seen price, so the DCB609-2 9.0Ah 2-pack is still the best value on the board at $23.78/Ah and the 61-inch gloss-white Husky at $928 is still the only bench inside its target. The day's finds are both at Alberta Drywall: the bare-tool option of the DCST970X1 60V string trimmer at $279 with 4 in stock, which undercuts Home Depot's DCST972B bare trimmer by $20, and a DeWalt-refurbished 21-inch single-stage snow blower kit at $1,099 with 3 in stock, $200 under Home Depot's new DCSNP2142Y2-CA — a refurbished 60V tool, so it clears the group's clearance rule outright. Supply kept thinning at the edges: the Amazon bare saw is down from 5 units to 4, Home Depot's own DCS578B is down to a single unit at Windermere, and KMS slipped from 13 to 12 on the same saw at Abbotsford. Walmart could not be read — its DCB612 listing answered with a press-and-hold bot check, so that row is carried forward at $328 and marked unverified. Home Depot's Must-See Deals week is the same one running to Sept 23, and its 105-item Depot Drop list still holds exactly one DeWalt entry, a construction tripod at $89.25 from $119. The Flipp sweep again found only KMS's monthly flyer (Sept 1 – Oct 1) with two unlabelled FlexVolt items at $278 and $428 that still cannot be identified. Canadian Tire and Rona were both re-swept and still carry no 60V FlexVolt at all."
+    },
+    {
+      "date": "2026-09-19",
+      "text": "Seventh straight day without a price move — every tracked row read back at its last-seen price, so the DCB609-2 9.0Ah 2-pack is still the best value on the board at $23.78/Ah and the 61-inch gloss-white Husky at $928 is still the only bench inside its target. The good news is a restock: the matte-grey 72-inch heavy-duty Husky bench is buyable again at $1,548 from $1,898, with an add-to-cart, delivery Sept 24–26 and free ship to Windermere, after reading out of stock yesterday — it is 18% off but still $149 above the $1,399 line, and the matte-black twin is still out. Widening the Alberta Drywall sweep added two 60V bare tools: a DeWalt-refurbished DCD130 mixer/drill bare tool at $279 with a single unit left, which clears the group's clearance rule outright and undercuts the same store's new DCD130 by $84.60, and the bare-tool option of the DCBL770X1 handheld blower at $297 with 3 in stock, against $499 for the kit. Supply kept thinning at the edges — the Amazon bare saw is down from 6 units to 5, and Walmart's DCB612 delivery slipped from Sept 25 to Sept 28 — while KMS is unchanged, still sold out at its lead store on the DCB612 and still $328 and $398 under MAP pricing. Home Depot's Must-See Deals week is the same one running to Sept 23, its only DeWalt entry a construction tripod at $89 from $119, with no 60V or Husky tool-storage pricing and the flyer widget rendering nothing again. Canadian Tire and Rona were both re-swept and still carry no 60V FlexVolt at all."
+    },
+    {
+      "date": "2026-09-18",
+      "text": "Sixth straight day without a price move — every tracked row read back at its last-seen price, so the DCB609-2 9.0Ah 2-pack is still the best value on the board at $23.78/Ah and the 61-inch gloss-white Husky at $928 is still the only bench inside its target. The real news is a loss: the matte-grey 72-inch heavy-duty Husky bench has gone out of stock online and is not sold in-store, which puts both 72-inch heavy-duty colours off the board and leaves the lighter standard-duty gloss red at $1,198 as the only 72-inch still buyable. Widening the Alberta Drywall sweep paid off with two 60V bare tools Home Depot does not list: a DCS388 FlexVolt reciprocating saw at $309.99 with 3 in stock, $59 under Home Depot's DCS389B, and a DeWalt-refurbished DCV585B dust extractor bare tool at $395 with 5 in stock — a refurbished bare tool, which clears the group's clearance rule outright. A third Alberta Drywall listing, a $315 \"Flex Volt 60V 7¼-inch circular saw\" carrying model code DCD575, was deliberately left off: the code and the quoted specs both read like a 20V saw, and it needs confirming before it goes on the board. Supply thinned around the edges — the Amazon bare saw is down from 7 units to 6 with delivery pushed to Sept 24–28, the Amazon DCB609 slipped again to Sept 29 – Oct 7, and KMS now reads sold out at its lead store on the DCB612 after showing 10 yesterday, though it is still in stock online. Home Depot's Must-See Deals week is the same one, running to Sept 23, with no DeWalt 60V or Husky tool-storage pricing surfacing and the flyer widget rendering nothing again. Canadian Tire and Rona were both re-swept and still carry no 60V FlexVolt at all."
+    },
+    {
+      "date": "2026-09-17",
+      "text": "Fifth straight day with no price movement — every tracked row read back at its last-seen price, so the DCB609-2 9.0Ah 2-pack is still the best value on the board at $23.78/Ah and the 61-inch gloss-white Husky at $928 is still the only bench inside its target. Two new Home Depot SKUs joined the 60V group, neither of them flagging: the DCBL777Y1 760 CFM blower kit with a 12Ah pack at $499 at regular price, and the DCCS670X1 16-inch chainsaw kit at $498 from $579 — 14% off, just under the 15% line, and out of stock at Windermere with delivery only. Stock read better than yesterday: the Home Depot DCS578B is back to plain in-stock after showing a single unit, and the battery shelf counts at Windermere are 5 on the DCB606-2, 4 on the DCB609-2 and 3 each on the DCB609 and DCB609C. Against that the Amazon bare saw slipped from 8 units to 7 and the Amazon DCB609 pushed its window out again to Sept 28 – Oct 6. A new online-only Must-See Deals week opened today and runs to Sept 23, but its Depot Drop list holds no DeWalt 60V and no Husky tool storage, and the flyer widget rendered nothing again. Canadian Tire and Rona were both re-swept and still carry no 60V FlexVolt. Later the same day the sweep was widened on Mike's go-ahead. Alberta Drywall & Stucco Supply, an Edmonton contractor supplier at 6030 50 St NW, joined the board with the DCB606 6.0Ah at $175 in stock for 24-hour pickup — $23 under Home Depot's sale price and the cheapest DCB606 anywhere on the watch, though at $29.17/Ah it still sits outside the $28/Ah flag. Grainger Canada joined with two packs on a markdown that runs to Oct 30: DCB606 $205.99 from $350.94 and DCB612 $345.99 from $518.71. Home Hardware, CanuckTools, Federated Tool, Atlas Machinery, Contractor Cave and NAPA Canada were all checked and skipped — each at or above prices already tracked, with CanuckTools and Federated Tool returning identical prices on identical pages and almost certainly one operator behind two storefronts."
+    },
+    {
+      "date": "2026-09-16",
+      "text": "Fourth straight day with no price movement — every one of the 35 tracked rows read back at its last-seen price, so the DCB609-2 9.0Ah 2-pack is still the best value on the board at $23.78/Ah and the 61-inch gloss-white Husky at $928 is still the only bench inside its target. The one real change is a restock: the 61-inch heavy-duty bench in matte black is back at Windermere with a single unit and free pickup from today, after reading 0 and delivery-only yesterday. Stock is thinning elsewhere — the DCB612 12Ah is now out of stock online with only limited store stock, the Home Depot DCS578B is down to 1 at Windermere, and the Amazon bare saw has slipped from 9 units to 8 with its window pushed to Sept 22–24 while the Amazon DCB609 now quotes Sept 25 – Oct 5. Walmart read cleanly this time and confirms the DCB612 at $328 from Preston Hardware, so that row is verified again. Home Depot's online-only Must-See Deals week ends today with no DeWalt 60V or Husky tool-storage pricing in it; Canadian Tire and Rona were both re-swept and still carry no 60V FlexVolt at all."
+    },
+    {
+      "date": "2026-09-15",
+      "text": "Third straight day without a single price move — every price the sweep could read held, so the DCB609-2 9.0Ah 2-pack is still the best value on the board at $23.78/Ah and the 61-inch gloss-white Husky at $928 is still the only bench inside its target. Two bare 60V brushless tools joined the watch from Home Depot's search, both at regular price and neither flagging: the DCED472B attachment-capable edger at $299, which is $150 under the DCED472 kit already tracked, and the DCS520B 6½-inch tracksaw at $589 with stock at Windermere in aisle 16, bay 006. Small movements around the edges: the DCB6112 12Ah pack has a delivery option again (Sept 16) after showing none, the 61-inch matte-black bench now reads 0 at Windermere and is delivery-only with ship-to-store still unavailable, and the Amazon DCB609 has slipped another week to Sept 24 – Oct 2 while the bare saw there holds at $269 with 9 left. Canadian Tire and Rona are unchanged — no 60V FlexVolt at either. Two sites could not be read today: Walmart.ca answered with a press-and-hold bot check, so its DCB612 row is carried forward from Sept 14 and marked unverified, and Home Depot's flyer widget again rendered nothing, though the Specials page still shows the online-only Must-See Deals week ending Sept 16 with no DeWalt 60V or Husky tool-storage event pricing."
+    },
+    {
+      "date": "2026-09-14",
+      "text": "Second straight day with no price movement — all 28 tracked items held, so the DCB609-2 9.0Ah 2-pack is still the best value on the board at $23.78/Ah and the 61-inch gloss-white Husky at $928 is still the only bench inside its target. The news is a restock: the 72-inch heavy-duty Husky bench in matte grey is back after two days out, 9 available with delivery Sept 18–20 or free ship to Windermere, still $1,548 from $1,898 — 18% off but well above the $1,399 line — while the matte-black twin remains out of stock online. Two new SKUs joined the sweep, both at regular price and neither flagging: the DCBL777B 780 CFM axial blower, a bare 60V tool at $349 with 5 on the shelf at Windermere, and the DCB609G oil-resistant 9.0Ah pack at $359, which is $20 over the plain DCB609 and a poor $39.89/Ah. Smaller notes: the tracked 61-inch matte-black bench has lost ship-to-store at Windermere and is delivery-only now, the Amazon bare saw is down to 9 units with its window pushed to Sept 18–22, and Canadian Tire and Rona are unchanged — still no 60V FlexVolt at either. Home Depot's flyer widget would not render today, so no flyer dates were read."
+    },
+    {
+      "date": "2026-09-13",
+      "text": "Not one tracked price moved today — all 28 items held, including DCB606 at $198, DCB609-2 at $428 and still the best value on the board at $23.78/Ah, and the 61-inch gloss-white Husky at $928, the only bench inside its target. What the sweep did turn up is three bare 60V brushless tools that Home Depot stocks at Windermere and the watch had been missing: the DCS578B circular saw at $369, the DCS389B reciprocating saw at $369, and the DCG418B grinder at $329, all three sitting in aisle 16, bay 004 and all at regular price, so none of them flag. The Home Depot DCS578B is the useful one, because it finally gives the Amazon listing a same-tool reference point and shows that $269 is $100 under the shelf price here. Worth noting but not tracked: DeWalt's 4-port 12V/20V/FlexVolt fast charger is cut to $228 from $349 — 35% off — at both Home Depot and Rona, but it's a charger, not a pack. Both 72-inch heavy-duty Husky benches are still out of stock online, the Amazon bare saw is down to 9 units, and Canadian Tire remains 12V/20V MAX only."
+    },
+    {
+      "date": "2026-09-12",
+      "text": "One real price cut and one supply loss. The Amazon listing for the DCS578B bare circular saw dropped from $278 to $269 — still Power Tools Inc, still only 10 left — which puts it $129 under KMS for the same bare tool. Against that, the 72-inch Husky bench is now effectively off the board: the matte-grey twin that replaced the black one yesterday has itself gone out of stock online, so both 72-inch heavy-duty colours are unavailable and the only 72-inch left is the lighter standard-duty gloss red at $1,198. Home Depot's search also turned up two SKUs worth tracking — a newer DCB6112 12Ah pack at $429 that is actually in stock at Windermere (aisle 16) while the older DCB612 has gone out of stock online, and the DCS781B bare 12-inch sliding miter saw at $969, which makes the $999 kit with a 9Ah battery and charger the obvious buy at $30 more. Everything else held: DCB606 $198, DCB609-2 $428 and still the best value at $23.78/Ah, DCB612 $328 at both KMS and Walmart. No target was newly cleared. Canadian Tire is still 12V/20V MAX only and Rona still lists no 60V packs."
+    },
+    {
+      "date": "2026-09-11",
+      "text": "Two additions and one restock, but no tracked price moved. Home Depot's own search surfaced the DCS781X1 12-inch FlexVolt sliding miter saw kit at $999, down from $1,249 — a 20% cut that clears the group's 15% line — and a matte-grey twin of the 72-inch Husky bench (H72MWC15GRY) at $1,548, was $1,898, which matters because the tracked matte-black version went out of stock online today and is not sold in stores, so the grey is now the only way to get that bench. The 61-inch heavy-duty bench in matte black is back in stock at $1,198 after three days listed out. Everything else held: DCB606 at $198 (24% off), DCB609-2 at $428 and still the best value on the board at $23.78/Ah, DCB612 at $328 from both KMS and Walmart, and the Amazon DCS578B bare saw at $278 with 10 left. Canadian Tire is still 12V/20V MAX only; Rona's search did submit today via the magnifier button and returned 23 DEWALT items with no 60V packs."
+    },
+    {
+      "date": "2026-09-10",
+      "text": "Best find since the watch opened: a genuine DeWalt DCS578B 7¼\" FlexVolt bare saw on Amazon.ca at $278 — $91 under Home Depot's own listing for the same tool and $120 under KMS — though it ships from marketplace seller Power Tools Inc with only 10 left, so it may not hold. Home Depot's own search also surfaced two SKUs the watch had been missing: the DCST972B bare string trimmer at $299, and a Husky standard-duty 61\" 10-drawer bench in gloss white at $928, the first bench to clear the $999 line for a 61\" — it's a lighter build than the tracked heavy-duty ones, but it's in stock and ships free to Windermere. Nothing tracked actually moved: DCB606 held at $198 (24% off), DCB609-2 at $428, DCB609C at $348, and the 72\" Husky at $1,548. Depot Deal Days has ended — a new flyer runs Sept 10–23 alongside an online-only Must-See Deals week to Sept 16. Canadian Tire is still 12V/20V MAX only, and Rona's search box would not submit today."
+    },
+    {
+      "date": "2026-09-09",
+      "text": "Widened the sweep past Home Depot and found the first real gap. The DCB612 12.0Ah is $328 at both KMS Tools and Walmart.ca — $91 under Home Depot's $419, and $27.33/Ah, inside the flag line. KMS turns out to be a full FlexVolt dealer with an Edmonton store: its DCB606 ($198) and DCB609 ($339) tie Home Depot exactly, its 9.0Ah 2-pack ($479) is worse, but it carries bare 60V tools Home Depot doesn't list, so the DCS578B circular saw at $398 and a clearance DCBL772X1 blower kit at $418 are now on the board. The Walmart listing is marketplace, sold and shipped by Preston Hardware. Best Buy Canada was checked and returns nothing for FlexVolt; Costco.ca, Acklands-Grainger and Atlas Machinery could not be reached, and Home Hardware's site would not run a search."
+    },
+    {
+      "date": "2026-09-09",
+      "text": "No tracked price actually moved today, but two things changed on the page. The DCB609-2 9.0Ah 2-pack picked up a markdown badge — $428, was $479 — which makes it the best value on the board at $23.78/Ah, inside the $24/Ah strong-buy line. The DCED472 edger kit finally returned a price ($449, online only), and three new SKUs joined the sweep: the DCB609C 9.0Ah battery-and-charger kit at $348 (was $398), the standard-duty 72\" 10-drawer Husky bench in gloss red at $1,198 — under the $1,399 target for a 72\", though it's a lighter build than the tracked heavy-duty one — and the 61\" 15-drawer heavy-duty bench in matte blue at $1,198, the same bench as the black one that's been out of stock. Canadian Tire and Rona were both re-swept and still carry no 60V FlexVolt; Amazon.ca turns up only third-party replacement packs."
+    },
+    {
+      "date": "2026-09-08",
+      "text": "Canadian Tire added to the daily sweep. Checked it the same day and it carries no 60V FlexVolt at all — the DeWalt battery range there is 12V and 20V MAX only, and the one \"FLEXVOLT\" hit is a USB charging accessory, not a 60V pack. No Husky either, since that's a Home Depot house brand. It stays on the sweep in case the range changes or a DeWalt promo lands."
+    },
+    {
+      "date": "2026-09-08",
+      "text": "Watchlist opened. Baseline pulled from Home Depot Canada with the store set to Edmonton Windermere. Two live markdowns on day one: the DCB606 6.0Ah battery at 24% off and the 72\" Husky bench at 18% off. Rona/Lowe's search returned nothing for FlexVolt; Amazon.ca to be added as a cross-check on the next run."
+    }
+  ]
+}

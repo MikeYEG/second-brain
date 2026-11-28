@@ -2,7 +2,7 @@
 type: infrastructure
 status: active
 tags: [40two, digitalocean, docker]
-updated: 2026-09-03
+updated: 2026-10-22
 ---
 
 
@@ -31,7 +31,11 @@ Credentials live in Vaultwarden and the `.env.<service>` files on the host — n
 
 ## Maintenance
 - Auto-updates monthly, mid-month (cron on the 15th).
+- Monthly cron on the 15th is too slow for emergency CVEs; patch by hand (see [[PHP2Shell Droplet Patch Runbook]]).
 - Covered by the weekly server health check — see [[Scheduled Briefs]].
 
 ## Links
 [[Claude Integrations]]
+
+## Log
+- 2026-10-22: php2shell (CVE-2026-109618/109619) exposure is Invoice Ninja (php:8.4-fpm base, last auto-update Oct 15 = pre-patch). Patched image invoiceninja-debian:5.13.50 is out (pushed Oct 21 23:15 UTC, after php 8.4.27). Claude couldn't SSH from Cowork; runbook written: [[PHP2Shell Droplet Patch Runbook]]. Not yet applied.

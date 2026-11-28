@@ -6,3 +6,6 @@
 .trash/
 .DS_Store
 Thumbs.db
+
+# Granola backup staging files (local only; the notes in Meetings/ are the backup)
+Meetings/.granola-sync/inbox/

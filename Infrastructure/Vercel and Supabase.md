@@ -2,7 +2,7 @@
 type: infrastructure
 status: active
 tags: [vercel, supabase, hosting, costs]
-updated: 2026-09-07
+updated: 2026-10-05
 ---
 
 # Vercel and Supabase
@@ -26,6 +26,7 @@ Vercel and Supabase MCP connectors in Claude (personal scope — cannot see the 
 - Nation Network on-demand tracking ~$1,250/mo (Edge Requests + ISR Writes ≈ half); levers: longer ISR revalidate / on-demand revalidation, image minimumCacheTTL, log-drain sampling. Jul 21 payment failure on card •0584 — confirm whose card.
 
 ## Log
+- 2026-10-05 — New Supabase project `dfo-app-dev` (ngnnovplvmofijeoseix, ca-central-1, Free) as the [[Daily Faceoff App]] dev database and the web demo's account store; `anon`/`authenticated` revoked from `public` (the service connects directly). Active Free projects now TournamentCaddy and dfo-app-dev (L11 paused); dfo-app-dev auto-pauses after 7 idle days, which turns the demo's sign-in off. Vercel project `dailyfaceoff-app` (this Hobby team) got the demo's account env vars in Production (DB URL via the transaction pooler, Clerk keys); values live in Vercel and the repo's `.env`.
 - 2026-09-07 — Cost review of Vercel + Supabase from receipts and live API data; recommendations above, nothing changed yet.
 - 2026-09-07 — Keep-alive cron added to TournamentCaddy (uncommitted); the existing daily auction-winner-emails cron also touches the DB. Hobby plan = max 2 crons/project, both now used. L11 intentionally left to auto-pause (90-day restore window; export zip is its archive).
 - 2026-09-07 — Org downgraded to Free; 4 projects deleted, 2 kept. Open: keep-alive for the two Free projects vs. accept auto-pause; idea floated of moving L11/TournamentCaddy DBs to the NHL Fantasy DO droplet.

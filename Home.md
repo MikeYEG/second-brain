@@ -1,6 +1,6 @@
 ---
 type: home
-updated: 2026-09-26
+updated: 2026-10-28
 ---
 
 # Home
@@ -12,8 +12,11 @@ The map of everything. Keep this page short — it's a table of contents, not a 
 - [[40Two]] — the business: proposal management + technology consulting
 - [[40Two Technology Services Launch]] — Technology section on 40two.ca
 - [[Truck Outfitters Shopify Migration]] — WooCommerce → Shopify theme + AIMS sync app
+- [[AIMS Replacement]] — idea: replacing Truck Outfitters' AIMS ERP; homework done 2026-10-30, pitch pending
+- [[Accessory Warehouse Shopify Theme]] — B2B sister-store theme with Year/Make/Model fitment; dev store walked, go-live checklist written
 - [[TNN Analytics Warehouse]] — Airbyte + Postgres + Metabase for The Nation Network
 - [[Nation Experiences Shopify Theme]] — Contiki-style restyle of the Nation Experiences store
+- [[Team Sites Rename]]: renaming the Nation team sites to the Daily Faceoff city brands; audit workbook done
 - [[WooCommerce to Shopify Outreach]] — email campaign to WooCommerce stores
 - [[MSP Selection - Vancouver Client]] — helping a client pick an MSP
 - [[Government Contracts]] — pursuing federal/Alberta/municipal work
@@ -26,6 +29,7 @@ The map of everything. Keep this page short — it's a table of contents, not a 
 - [[Involvi Website Refresh]]: involvi.ca speed/SEO fixes + refresh, monthly re-audit
 - [[DeWalt & Husky Deal Watch]] — daily tool price watch (personal; Claude artifact + vault history)
 - [[Daily Faceoff App]]: DFO phone app POC (Expo + goalie alert service), repo `dailyfaceoff-app`
+- [[AccountAtlas]]: accountatlas.ca content and SEO (personal; Canadian registered-account guides and tools)
 
 ## Ideas & paused
 
@@ -56,6 +60,7 @@ The map of everything. Keep this page short — it's a table of contents, not a 
 
 ## Reference
 
+- `Meetings/`: Granola meeting notes, backed up nightly (see [[Scheduled Briefs]])
 - [[Vault Conventions for Claude]]
 - [[40Two Standard Quote Terms]]
 - [[Scheduled Briefs]]

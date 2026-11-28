@@ -2,7 +2,7 @@
 type: infrastructure
 status: active
 tags: [claude, mcp]
-updated: 2026-09-03
+updated: 2026-10-28
 ---
 
 
@@ -11,7 +11,7 @@ updated: 2026-09-03
 What Claude can reach, and how.
 
 ## Connectors (Claude account)
-Gmail (mike@infinitysquared.net), Google Calendar, Google Drive, Microsoft 365 (40Two tenant — Outlook, Teams, SharePoint), Slack (40Two workspace), Supabase, Vercel, Indeed, QuickBooks via the custom "40Two Claude MCP QBO" connector.
+Gmail (mike@infinitysquared.net), Google Calendar, Google Drive, Microsoft 365 (40Two tenant — Outlook, Teams, SharePoint), Slack (40Two workspace), Supabase, Vercel, Indeed, QuickBooks via the custom "40Two Claude MCP QBO" connector, Granola (mike@40two.ca, free MCP plan: summaries and notes, no transcripts, last 30 days only; backed up nightly to `Meetings/`).
 
 Note: the Better Collective Google Workspace account can't be connected — that domain is managed by their own Claude Enterprise org.
 
